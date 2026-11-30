@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Matikan kunci kod laluan",
 		"Kunci dimatikan",
 		"Saya terlupa kedua-duanya.",
-		"Terlupa <u>kod laluan kunci</u> dan <u>kata laluan akaun</u>? Log keluar dan tetapkan semula kata laluan. Kunci kod laluan akan dimatikan."
+		"Terlupa <u>kod laluan kunci</u> dan <u>kata laluan akaun</u>? Log keluar dan tetapkan semula kata laluan. Kunci kod laluan akan dimatikan.",
+		"Pada peranti ini, anda boleh membuka kunci diari dengan %t dan bukan dengan kunci kod laluan",
+		"Pergi ke Tetapan",
+		"Hidupkan Kunci Apl? Buka kunci dengan %t semasa membuka apl supaya tiada sesiapa mengintai"
 	],
 	pincode: [
 		"Masukkan kod laluan anda",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Kunci Apl", 
+		"Buka kunci dengan %t apabila membuka apl", 
+		"Kunci Apl dihidupkan", 
+		"Kunci Apl dimatikan", 
+		"Sediakan kunci skrin dalam tetapan peranti terlebih dahulu", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"cap jari atau wajah", 
+		"kod laluan peranti", 
+		"Web dan peranti anda yang lain masih menggunakan kunci kod laluan. Buang kod laluan juga?", 
+		"Buang kod laluan", 
+		"Diari pada peranti ini akan kembali menggunakan kunci kod laluan"
+	], 
 	passkey: [
 		"Passkey (kunci laluan)",
 		"Tambah Passkey",

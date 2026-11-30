@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Kashe makullin lambar sirri",
 		"An kashe makulli",
 		"Na manta duka biyun.",
-		"Ka manta <u>lambar makulli</u> da <u>kalmar sirrin asusu</u>? Fita ka sake saita kalmar sirri. Za a kashe makullin."
+		"Ka manta <u>lambar makulli</u> da <u>kalmar sirrin asusu</u>? Fita ka sake saita kalmar sirri. Za a kashe makullin.",
+		"A wannan na'urar za ka iya buɗe littafin tarihinka da %t maimakon makullin lambar sirri",
+		"Je zuwa Saituna",
+		"Kunna makullin manhaja? Buɗe da %t lokacin da ka buɗe manhajar, don kada kowa ya leƙa"
 	],
 	pincode: [
 		"Shigar da lambar sirrinka",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Makullin manhaja", 
+		"Buɗe da %t lokacin da aka buɗe manhajar", 
+		"Makullin manhaja yana kunne", 
+		"Makullin manhaja a kashe yake", 
+		"Da farko saita makullin allo a saitunan na’urar", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"zanen yatsa ko fuska", 
+		"lambar sirrin na’ura", 
+		"Yanar gizo da sauran na'urorinka za su ci gaba da amfani da makullin lambar sirri. A cire lambar sirrin ma?", 
+		"Cire lambar sirri", 
+		"Littafin tarihi a wannan na'urar zai koma amfani da makullin lambar sirri"
+	], 
 	passkey: [
 		"Passkeys",
 		"Ƙara Passkey",

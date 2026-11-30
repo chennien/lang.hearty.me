@@ -377,7 +377,10 @@ _h$["e"] = _h$["e"] || {
 		"Poista näyttölukko",
 		"Näyttölukko poistettu",
 		"Unohdin molemmat",
-		"Unohditko <u>näyttölukon PIN-koodin</u> ja <u>Hearty-tilin salasanan</u>?<br>Kirjaudu ulos ja nollaa salasana (näyttölukko poistuu samalla)"
+		"Unohditko <u>näyttölukon PIN-koodin</u> ja <u>Hearty-tilin salasanan</u>?<br>Kirjaudu ulos ja nollaa salasana (näyttölukko poistuu samalla)",
+		"Tällä laitteella voit avata päiväkirjan %t-toiminnolla näyttölukon PIN-koodin sijaan",
+		"Siirry asetuksiin",
+		"Otetaanko sovelluslukitus käyttöön? Avaa lukitus %t-toiminnolla, kun avaat sovelluksen, niin kukaan ei pääse kurkkimaan"
 	],
 	pincode: [
 		"Anna PIN-koodi",
@@ -744,6 +747,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Sovelluslukitus", 
+		"Avaa lukitus sovellusta avattaessa: %t", 
+		"Sovelluslukitus on käytössä", 
+		"Sovelluslukitus ei ole käytössä", 
+		"Ota ensin näytön lukitus käyttöön laitteen asetuksista", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"sormenjälki tai kasvot", 
+		"laitteen pääsykoodi", 
+		"Verkossa ja muilla laitteillasi käytetään yhä näyttölukon PIN-koodia. Poistetaanko myös PIN-koodi?", 
+		"Poista PIN-koodi", 
+		"Tämän laitteen päiväkirja käyttää taas näyttölukon PIN-koodia"
+	], 
 	passkey: [
 		"Passkey-tunnisteet",
 		"Lisää Passkey",

@@ -377,7 +377,10 @@ _h$["e"] = _h$["e"] || {
 		"Vypnúť zámok",
 		"Zámok obrazovky vypnutý",
 		"Zabudol/a som oboje",
-		"Zabudol/a si <u>PIN zámku</u> aj <u>heslo k účtu</u>?<br>Odhlás sa a obnov heslo (zámok sa tiež vypne)"
+		"Zabudol/a si <u>PIN zámku</u> aj <u>heslo k účtu</u>?<br>Odhlás sa a obnov heslo (zámok sa tiež vypne)",
+		"Na tomto zariadení môžeš denník odomykať pomocou %t namiesto PIN zámku obrazovky",
+		"Prejsť do nastavení",
+		"Zapnúť zámok aplikácie? Pri otvorení ju odomkneš pomocou %t, aby ti nikto nepozeral cez plece"
 	],
 	pincode: [
 		"Zadaj PIN",
@@ -744,6 +747,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Zámok aplikácie", 
+		"Pri otvorení aplikácie odomknúť pomocou %t", 
+		"Zámok aplikácie je zapnutý", 
+		"Zámok aplikácie je vypnutý", 
+		"Najprv si v nastaveniach zariadenia nastavte zámku obrazovky", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"odtlačku prsta alebo tváre", 
+		"kódu zariadenia", 
+		"Na webe a ostatných zariadeniach zostane PIN zámok obrazovky. Odstrániť aj PIN?", 
+		"Odstrániť PIN", 
+		"Denník na tomto zariadení bude znova používať PIN zámok obrazovky"
+	], 
 	passkey: [
 		"Passkey",
 		"Pridať Passkey",

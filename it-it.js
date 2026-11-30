@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Disattiva blocco",
 		"Blocco disattivato",
 		"Dimenticati entrambi?",
-		"Dimenticati <u>codice</u> e <u>password</u>? Esci e reimposta la password: il blocco verrà disattivato."
+		"Dimenticati <u>codice</u> e <u>password</u>? Esci e reimposta la password: il blocco verrà disattivato.",
+		"Su questo dispositivo puoi sbloccare il diario con %t invece del blocco con codice",
+		"Vai alle impostazioni",
+		"Attivare il blocco app? Sbloccala con %t all’apertura per tenere lontani gli sguardi indiscreti"
 	],
 	pincode: [
 		"Inserisci il codice",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Blocco app", 
+		"Sblocca con %t all’apertura dell’app", 
+		"Il blocco app è attivo", 
+		"Il blocco app è disattivato", 
+		"Configura prima un blocco schermo nelle impostazioni del dispositivo", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"impronta o volto", 
+		"codice del dispositivo", 
+		"Il web e gli altri dispositivi continueranno a usare il blocco con codice. Vuoi rimuoverlo?", 
+		"Rimuovi codice", 
+		"Il diario su questo dispositivo tornerà a usare il blocco con codice"
+	], 
 	passkey: [
 		"Passkey",
 		"Aggiungi Passkey",

@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Wyłącz blokadę",
 		"Blokada wyłączona",
 		"Nie pamiętasz obu?",
-		"Nie pamiętasz <u>kodu</u> ani <u>hasła</u>? Wyloguj się i zresetuj hasło – blokada zostanie wyłączona."
+		"Nie pamiętasz <u>kodu</u> ani <u>hasła</u>? Wyloguj się i zresetuj hasło – blokada zostanie wyłączona.",
+		"Na tym urządzeniu możesz odblokowywać dziennik za pomocą %t zamiast blokady kodem",
+		"Przejdź do ustawień",
+		"Włączyć blokadę aplikacji? Odblokowuj ją za pomocą %t przy otwieraniu, by nikt nie podglądał"
 	],
 	pincode: [
 		"Wpisz kod",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Blokada aplikacji", 
+		"Odblokowuj za pomocą %t przy otwieraniu aplikacji", 
+		"Blokada aplikacji jest włączona", 
+		"Blokada aplikacji jest wyłączona", 
+		"Najpierw ustaw blokadę ekranu w ustawieniach urządzenia", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"odcisku palca lub twarzy", 
+		"kodu urządzenia", 
+		"W przeglądarce i na innych urządzeniach nadal będzie działać blokada kodem. Usunąć też kod?", 
+		"Usuń kod", 
+		"Dziennik na tym urządzeniu znów będzie używać blokady kodem"
+	], 
 	passkey: [
 		"Klucze Passkey",
 		"Dodaj klucz Passkey",

@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Nonaktifkan kunci",
 		"Kunci dinonaktifkan",
 		"Lupa keduanya?",
-		"Lupa <u>kode sandi</u> dan <u>kata sandi akun</u>? Keluar dan atur ulang kata sandi; kunci akan nonaktif."
+		"Lupa <u>kode sandi</u> dan <u>kata sandi akun</u>? Keluar dan atur ulang kata sandi; kunci akan nonaktif.",
+		"Di perangkat ini, kamu bisa membuka buku harian dengan %t sebagai ganti kunci kode sandi",
+		"Buka Pengaturan",
+		"Aktifkan Kunci Aplikasi? Buka dengan %t saat membuka aplikasi agar tidak ada yang mengintip"
 	],
 	pincode: [
 		"Masukkan kode sandi",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Kunci Aplikasi", 
+		"Buka kunci dengan %t saat membuka aplikasi", 
+		"Kunci Aplikasi aktif", 
+		"Kunci Aplikasi nonaktif", 
+		"Atur kunci layar di pengaturan perangkat terlebih dahulu", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"sidik jari atau wajah", 
+		"kode sandi perangkat", 
+		"Web dan perangkatmu yang lain tetap memakai kunci kode sandi. Hapus kode sandinya juga?", 
+		"Hapus kode sandi", 
+		"Buku harian di perangkat ini akan kembali memakai kunci kode sandi"
+	], 
 	passkey: [
 		"Passkey",
 		"Tambah Passkey",

@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Code-Sperre deaktivieren",
 		"Sperre deaktiviert",
 		"Beides vergessen?",
-		"<u>Sperrcode</u> und <u>Kontopasswort</u> vergessen? Melde dich ab und setze das Passwort zurück – die Code-Sperre wird dann deaktiviert."
+		"<u>Sperrcode</u> und <u>Kontopasswort</u> vergessen? Melde dich ab und setze das Passwort zurück – die Code-Sperre wird dann deaktiviert.",
+		"Auf diesem Gerät kannst du dein Tagebuch mit %t statt mit der Code-Sperre entsperren",
+		"Zu den Einstellungen",
+		"App-Sperre aktivieren? Beim Öffnen der App mit %t entsperren – so schaut niemand mit"
 	],
 	pincode: [
 		"Code eingeben",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"App-Sperre", 
+		"Beim Öffnen der App mit %t entsperren", 
+		"App-Sperre ist aktiviert", 
+		"App-Sperre ist deaktiviert", 
+		"Richte zuerst eine Displaysperre in den Geräteeinstellungen ein", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"Fingerabdruck oder Gesicht", 
+		"Gerätecode", 
+		"Im Web und auf deinen anderen Geräten gilt weiterhin die Code-Sperre. Auch den Code entfernen?", 
+		"Code entfernen", 
+		"Dein Tagebuch auf diesem Gerät nutzt wieder die Code-Sperre"
+	], 
 	passkey: [
 		"Passkeys",
 		"Passkey hinzufügen",

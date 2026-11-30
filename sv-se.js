@@ -377,7 +377,10 @@ _h$["e"] = _h$["e"] || {
 		"Stäng av skärmlås",
 		"Skärmlåset är avstängt",
 		"Jag har glömt båda",
-		"Glömt både <u>skärmlåsets PIN</u> och <u>lösenordet till Hearty</u>?<br>Logga ut och återställ lösenordet (skärmlåset stängs också av)"
+		"Glömt både <u>skärmlåsets PIN</u> och <u>lösenordet till Hearty</u>?<br>Logga ut och återställ lösenordet (skärmlåset stängs också av)",
+		"På den här enheten kan du låsa upp dagboken med %t i stället för skärmlåsets PIN",
+		"Gå till inställningar",
+		"Slå på applås? Lås upp med %t när du öppnar appen så att ingen kan kika"
 	],
 	pincode: [
 		"Ange PIN",
@@ -744,6 +747,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Applås", 
+		"Lås upp med %t när appen öppnas", 
+		"Applås är på", 
+		"Applås är av", 
+		"Ställ först in ett skärmlås i enhetens inställningar", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"fingeravtryck eller ansikte", 
+		"enhetens lösenkod", 
+		"På webben och dina andra enheter används fortfarande skärmlåsets PIN. Vill du ta bort den också?", 
+		"Ta bort PIN", 
+		"Dagboken på den här enheten använder skärmlåsets PIN igen"
+	], 
 	passkey: [
 		"Passkey",
 		"Lägg till Passkey",

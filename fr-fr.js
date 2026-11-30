@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Désactiver",
 		"Verrouillage désactivé",
 		"Les deux oubliés ?",
-		"<u>Code</u> et <u>mot de passe</u> oubliés ? Déconnecte-toi et réinitialise le mot de passe : le verrouillage sera désactivé."
+		"<u>Code</u> et <u>mot de passe</u> oubliés ? Déconnecte-toi et réinitialise le mot de passe : le verrouillage sera désactivé.",
+		"Sur cet appareil, tu peux déverrouiller ton journal avec %t au lieu du verrouillage par code",
+		"Ouvrir les réglages",
+		"Activer le verrouillage de l’app ? Déverrouille-la avec %t à l’ouverture pour éviter les regards indiscrets"
 	],
 	pincode: [
 		"Saisis ton code",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Verrouillage de l’app", 
+		"Déverrouiller avec %t à l’ouverture de l’app", 
+		"Le verrouillage de l’app est activé", 
+		"Le verrouillage de l’app est désactivé", 
+		"Configurez d’abord un verrouillage de l’écran dans les réglages de l’appareil", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"l’empreinte ou le visage", 
+		"le code de l’appareil", 
+		"Le web et tes autres appareils utiliseront toujours le verrouillage par code. Le supprimer aussi ?", 
+		"Supprimer le code", 
+		"Ton journal sur cet appareil utilisera de nouveau le verrouillage par code"
+	], 
 	passkey: [
 		"Passkeys",
 		"Ajouter une Passkey",

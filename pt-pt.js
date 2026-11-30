@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Desativar bloqueio",
 		"Bloqueio desativado",
 		"Esqueceste os dois?",
-		"Esqueceste o <u>código</u> e a <u>palavra-passe</u>? Termina sessão e redefine a palavra-passe; o bloqueio será desativado."
+		"Esqueceste o <u>código</u> e a <u>palavra-passe</u>? Termina sessão e redefine a palavra-passe; o bloqueio será desativado.",
+		"Neste dispositivo podes desbloquear o diário com %t em vez do bloqueio por código",
+		"Ir para as definições",
+		"Ativar o bloqueio da app? Desbloqueia com %t ao abrir a app para evitar olhares curiosos"
 	],
 	pincode: [
 		"Introduz o código",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Bloqueio da app", 
+		"Desbloquear com %t ao abrir a app", 
+		"O bloqueio da app está ativado", 
+		"O bloqueio da app está desativado", 
+		"Configure primeiro um bloqueio de ecrã nas definições do dispositivo", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"impressão digital ou rosto", 
+		"código do dispositivo", 
+		"A web e os teus outros dispositivos continuarão a usar o bloqueio por código. Remover também o código?", 
+		"Remover código", 
+		"O diário neste dispositivo voltará a usar o bloqueio por código"
+	], 
 	passkey: [
 		"Passkeys",
 		"Adicionar Passkey",

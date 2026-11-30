@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"I-off ang screen lock",
 		"Naka-off na ang screen lock",
 		"Nakalimutan ko pareho",
-		"Nakalimutan ang <u>PIN ng screen lock</u> at <u>password ng account</u>?<br>Mag-sign out at i-reset ang password (mao-off din ang screen lock)"
+		"Nakalimutan ang <u>PIN ng screen lock</u> at <u>password ng account</u>?<br>Mag-sign out at i-reset ang password (mao-off din ang screen lock)",
+		"Sa device na ito, puwede mong i-unlock ang journal gamit ang %t sa halip na PIN ng screen lock",
+		"Pumunta sa Settings",
+		"I-on ang App Lock? I-unlock gamit ang %t pagbukas ng app para walang makasilip"
 	],
 	pincode: [
 		"Ilagay ang PIN",
@@ -745,6 +748,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"App Lock", 
+		"I-unlock gamit ang %t kapag binubuksan ang app", 
+		"Naka-on ang App Lock", 
+		"Naka-off ang App Lock", 
+		"Mag-set up muna ng screen lock sa settings ng device", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"fingerprint o mukha", 
+		"passcode ng device", 
+		"Gagamit pa rin ng PIN ng screen lock ang web at iba mong device. Alisin din ang PIN?", 
+		"Alisin ang PIN", 
+		"Babalik sa PIN ng screen lock ang journal sa device na ito"
+	], 
 	passkey: [
 		"Passkeys",
 		"Magdagdag ng Passkey",

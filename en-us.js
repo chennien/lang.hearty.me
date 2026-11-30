@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Disable lock", 
 		"Lock disabled", 
 		"Forgot both?", 
-		"Forgot both <u>passcode</u> and <u>password</u>? Sign out and reset your password; the lock will be disabled."
+		"Forgot both <u>passcode</u> and <u>password</u>? Sign out and reset your password; the lock will be disabled.", 
+		"You can unlock your journal with %t on this device instead of the passcode lock", 
+		"Go to Settings", 
+		"Turn on App Lock? Unlock with %t when opening the app to keep prying eyes out"
 	], 
 	pincode: [
 		"Enter passcode", 
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"App Lock", 
+		"Unlock with %t when opening the app", 
+		"App Lock is on", 
+		"App Lock is off", 
+		"Set up a screen lock in your device settings first", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"fingerprint or face", 
+		"device passcode", 
+		"The web and your other devices will still use the passcode lock. Remove it too?", 
+		"Remove passcode", 
+		"Your journal on this device will use the passcode lock again"
+	], 
 	passkey: [
 		"Passkeys", 
 		"Add Passkey", 

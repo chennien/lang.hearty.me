@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Kilidi kapat",
 		"Kilit kapatıldı",
 		"İkisini de mi unuttun?",
-		"<u>Kilit şifresini</u> ve <u>hesap şifreni</u> unuttuysan çıkış yap ve şifreni sıfırla; kilit kapanacak."
+		"<u>Kilit şifresini</u> ve <u>hesap şifreni</u> unuttuysan çıkış yap ve şifreni sıfırla; kilit kapanacak.",
+		"Bu cihazda günlüğünü şifre kilidi yerine %t ile açabilirsin",
+		"Ayarlara git",
+		"Uygulama kilidi açılsın mı? Uygulamayı açarken %t ile kilidi kaldır, kimse göz atamasın"
 	],
 	pincode: [
 		"Kilit şifreni gir",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Uygulama kilidi", 
+		"Uygulamayı açarken kilidi aç: %t", 
+		"Uygulama kilidi açık", 
+		"Uygulama kilidi kapalı", 
+		"Önce cihaz ayarlarından bir ekran kilidi ayarlayın", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"parmak izi veya yüz", 
+		"cihaz parolası", 
+		"Web’de ve diğer cihazlarında şifre kilidi kullanılmaya devam edecek. Şifre de kaldırılsın mı?", 
+		"Şifreyi kaldır", 
+		"Bu cihazdaki günlük yeniden şifre kilidini kullanacak"
+	], 
 	passkey: [
 		"Passkey",
 		"Passkey ekle",

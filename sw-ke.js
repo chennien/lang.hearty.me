@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Zima kufuli",
 		"Kufuli imezimwa",
 		"Umesahau zote mbili?",
-		"Umesahau <u>nambari ya siri</u> na <u>nenosiri</u>? Ondoka na uweke upya nenosiri; kufuli itazimwa."
+		"Umesahau <u>nambari ya siri</u> na <u>nenosiri</u>? Ondoka na uweke upya nenosiri; kufuli itazimwa.",
+		"Kwenye kifaa hiki unaweza kufungua shajara kwa %t badala ya kufuli ya nambari ya siri",
+		"Nenda kwenye Mipangilio",
+		"Washa kufuli ya programu? Fungua kwa %t unapofungua programu ili mtu yeyote asichungulie"
 	],
 	pincode: [
 		"Weka nambari ya siri",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Kufuli ya programu", 
+		"Fungua kwa %t unapofungua programu", 
+		"Kufuli ya programu imewashwa", 
+		"Kufuli ya programu imezimwa", 
+		"Kwanza weka kufuli ya skrini katika mipangilio ya kifaa", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"alama ya kidole au uso", 
+		"nambari ya siri ya kifaa", 
+		"Wavuti na vifaa vyako vingine vitaendelea kutumia kufuli ya nambari ya siri. Uiondoe pia?", 
+		"Ondoa nambari ya siri", 
+		"Shajara kwenye kifaa hiki itarudi kutumia kufuli ya nambari ya siri"
+	], 
 	passkey: [
 		"Passkey",
 		"Ongeza Passkey",

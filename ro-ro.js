@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Dezactivează blocarea",
 		"Blocare dezactivată",
 		"Le-ai uitat pe amândouă?",
-		"Ai uitat <u>codul</u> și <u>parola</u>? Deconectează-te și resetează parola; blocarea se va dezactiva."
+		"Ai uitat <u>codul</u> și <u>parola</u>? Deconectează-te și resetează parola; blocarea se va dezactiva.",
+		"Pe acest dispozitiv poți debloca jurnalul cu %t în loc de blocarea cu cod",
+		"Mergi la setări",
+		"Activezi blocarea aplicației? Deblochezi cu %t la deschidere, ca să nu se uite nimeni"
 	],
 	pincode: [
 		"Introdu codul",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Blocarea aplicației", 
+		"Deblochează cu %t la deschiderea aplicației", 
+		"Blocarea aplicației este activată", 
+		"Blocarea aplicației este dezactivată", 
+		"Configurează mai întâi o blocare a ecranului din setările dispozitivului", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"amprentă sau față", 
+		"codul dispozitivului", 
+		"Pe web și pe celelalte dispozitive rămâne blocarea cu cod. Elimini și codul?", 
+		"Elimină codul", 
+		"Jurnalul de pe acest dispozitiv va folosi din nou blocarea cu cod"
+	], 
 	passkey: [
 		"Passkey-uri",
 		"Adaugă Passkey",

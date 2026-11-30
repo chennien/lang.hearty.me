@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Vergrendeling uit",
 		"Vergrendeling uitgeschakeld",
 		"Beide vergeten?",
-		"<u>Toegangscode</u> én <u>wachtwoord</u> vergeten? Log uit en reset je wachtwoord; de vergrendeling gaat dan uit."
+		"<u>Toegangscode</u> én <u>wachtwoord</u> vergeten? Log uit en reset je wachtwoord; de vergrendeling gaat dan uit.",
+		"Op dit apparaat kun je je dagboek ontgrendelen met %t in plaats van met je toegangscode",
+		"Naar instellingen",
+		"App-vergrendeling aanzetten? Ontgrendel met %t bij het openen, zodat niemand kan meekijken"
 	],
 	pincode: [
 		"Toegangscode invoeren",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"App-vergrendeling", 
+		"Ontgrendel met %t bij het openen van de app", 
+		"App-vergrendeling staat aan", 
+		"App-vergrendeling staat uit", 
+		"Stel eerst een schermvergrendeling in via de instellingen van je apparaat", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"vingerafdruk of gezicht", 
+		"apparaatcode", 
+		"Op het web en je andere apparaten blijft de toegangscode gelden. Ook de toegangscode verwijderen?", 
+		"Toegangscode verwijderen", 
+		"Je dagboek op dit apparaat gebruikt weer de toegangscode"
+	], 
 	passkey: [
 		"Passkeys",
 		"Passkey toevoegen",

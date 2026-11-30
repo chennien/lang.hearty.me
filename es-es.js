@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Desactivar bloqueo",
 		"Bloqueo desactivado",
 		"Olvidé ambos",
-		"¿Olvidaste el <u>PIN</u> y la <u>contraseña</u>?<br>Cierra sesión y restablece la contraseña; el bloqueo se desactivará."
+		"¿Olvidaste el <u>PIN</u> y la <u>contraseña</u>?<br>Cierra sesión y restablece la contraseña; el bloqueo se desactivará.",
+		"En este dispositivo puedes desbloquear tu diario con %t en lugar del PIN del bloqueo de pantalla",
+		"Ir a Ajustes",
+		"¿Activar el bloqueo de la app? Desbloquéala con %t al abrirla para evitar miradas indiscretas"
 	],
 	pincode: [
 		"Introduce tu PIN",
@@ -745,6 +748,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Bloqueo de la app", 
+		"Desbloquear con %t al abrir la app", 
+		"El bloqueo de la app está activado", 
+		"El bloqueo de la app está desactivado", 
+		"Primero configura un bloqueo de pantalla en los ajustes del dispositivo", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"huella o rostro", 
+		"código del dispositivo", 
+		"La web y tus otros dispositivos seguirán usando el PIN del bloqueo de pantalla. ¿Quieres quitarlo también?", 
+		"Quitar PIN", 
+		"Tu diario en este dispositivo volverá a usar el PIN del bloqueo de pantalla"
+	], 
 	passkey: [
 		"Passkeys",
 		"Añadir Passkey",

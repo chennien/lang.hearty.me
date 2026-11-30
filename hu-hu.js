@@ -377,7 +377,10 @@ _h$["e"] = _h$["e"] || {
 		"Képernyőzár kikapcsolása",
 		"Képernyőzár kikapcsolva",
 		"Bocs, mindkettőt elfelejtettem",
-		"Elfelejtetted a <u>képernyőzár PIN-kódját</u> és a <u>Hearty-fiókod jelszavát</u> is?<br>Jelentkezz ki, és állítsd vissza a jelszót (a képernyőzár is kikapcsol)"
+		"Elfelejtetted a <u>képernyőzár PIN-kódját</u> és a <u>Hearty-fiókod jelszavát</u> is?<br>Jelentkezz ki, és állítsd vissza a jelszót (a képernyőzár is kikapcsol)",
+		"Ezen az eszközön a naplót %t segítségével is feloldhatod a PIN-kódos képernyőzár helyett",
+		"Ugrás a beállításokhoz",
+		"Bekapcsolod az appzárat? Megnyitáskor %t segítségével oldhatod fel, így senki sem leskelődhet"
 	],
 	pincode: [
 		"Add meg a PIN-kódot",
@@ -744,6 +747,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Appzár", 
+		"Feloldás az app megnyitásakor: %t", 
+		"Az appzár be van kapcsolva", 
+		"Az appzár ki van kapcsolva", 
+		"Először állíts be képernyőzárat az eszköz beállításaiban", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"ujjlenyomat vagy arc", 
+		"eszközkód", 
+		"A weben és a többi eszközödön továbbra is a PIN-kódos képernyőzár marad. A PIN-kódot is törlöd?", 
+		"PIN-kód törlése", 
+		"Ezen az eszközön a napló ismét a PIN-kódos képernyőzárat használja"
+	], 
 	passkey: [
 		"Passkey (hozzáférési kulcs)",
 		"Passkey hozzáadása",

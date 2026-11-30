@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Slå kodelås fra",
 		"Lås slået fra",
 		"Jeg har glemt begge.",
-		"Glemt både <u>låsekoden</u> og <u>adgangskoden</u>? Log ud og nulstil adgangskoden. Kodelåsen slås derefter fra."
+		"Glemt både <u>låsekoden</u> og <u>adgangskoden</u>? Log ud og nulstil adgangskoden. Kodelåsen slås derefter fra.",
+		"På denne enhed kan du låse din dagbog op med %t i stedet for kodelåsen",
+		"Gå til indstillinger",
+		"Slå applås til? Lås op med %t, når du åbner appen, så ingen kan kigge med"
 	],
 	pincode: [
 		"Indtast din kode",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Applås", 
+		"Lås op med %t, når appen åbnes", 
+		"Applås er slået til", 
+		"Applås er slået fra", 
+		"Konfigurer først en skærmlås i enhedens indstillinger", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"fingeraftryk eller ansigt", 
+		"enhedens adgangskode", 
+		"På nettet og dine andre enheder bruges kodelåsen stadig. Vil du også fjerne koden?", 
+		"Fjern kode", 
+		"Dagbogen på denne enhed bruger kodelåsen igen"
+	], 
 	passkey: [
 		"Adgangsnøgler",
 		"Tilføj adgangsnøgle",

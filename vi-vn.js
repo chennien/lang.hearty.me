@@ -378,7 +378,10 @@ _h$["e"] = _h$["e"] || {
 		"Tắt khóa mật mã",
 		"Đã tắt khóa",
 		"Tôi quên cả hai.",
-		"Quên cả <u>mật mã</u> lẫn <u>mật khẩu</u>? Đăng xuất và đặt lại mật khẩu; khóa sẽ được tắt."
+		"Quên cả <u>mật mã</u> lẫn <u>mật khẩu</u>? Đăng xuất và đặt lại mật khẩu; khóa sẽ được tắt.",
+		"Trên thiết bị này, bạn có thể mở khóa nhật ký bằng %t thay cho khóa mật mã",
+		"Đi tới cài đặt",
+		"Bật khóa ứng dụng? Mở khóa bằng %t khi mở ứng dụng để không ai nhìn trộm"
 	],
 	pincode: [
 		"Nhập mật mã",
@@ -743,6 +746,21 @@ _h$["I"] = _h$["I"] || {
 
 // account
 _h$["a"] = _h$["a"] || {
+	applock: [
+		"Khóa ứng dụng", 
+		"Mở khóa bằng %t khi mở ứng dụng", 
+		"Đã bật khóa ứng dụng", 
+		"Đã tắt khóa ứng dụng", 
+		"Vui lòng thiết lập khóa màn hình trong cài đặt thiết bị trước", 
+		"Face ID", 
+		"Touch ID", 
+		"Optic ID", 
+		"vân tay hoặc khuôn mặt", 
+		"mật mã thiết bị", 
+		"Trên web và các thiết bị khác vẫn dùng khóa mật mã. Xóa luôn mật mã?", 
+		"Xóa mật mã", 
+		"Nhật ký trên thiết bị này sẽ dùng lại khóa mật mã"
+	], 
 	passkey: [
 		"Passkey",
 		"Thêm Passkey",
