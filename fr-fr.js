@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Ajouter une Passkey",
 		"Aucune Passkey",
 		"Aide",
-		"Connecte-toi avec Face ID, empreinte ou verrouillage d'écran, sans identifiant ni mot de passe, à l'abri de l'hameçonnage.<br><br>Les Passkeys sont stockées sur ton appareil ou dans un gestionnaire de mots de passe (trousseau iCloud, Gestionnaire de mots de passe de Google…). Hearty Journal ne garde qu'une clé publique, inutilisable pour se connecter.<br><br>Retirer une Passkey ne déconnecte pas les appareils. Après un changement d'identifiant, l'ancien nom peut rester affiché, sans effet sur la connexion.",
+		"Connecte-toi avec Face ID, empreinte ou verrouillage d'écran, sans identifiant ni mot de passe.<br><br>Les Passkeys sont stockées sur ton appareil ou dans un gestionnaire de mots de passe (trousseau iCloud, Gestionnaire de mots de passe de Google…). Hearty Journal ne garde qu'une clé publique, inutilisable pour se connecter.<br><br>Retirer une Passkey ne déconnecte pas les appareils. Après un changement d'identifiant, l'ancien nom peut rester affiché, sans effet sur la connexion.",
 		"Connexion sans identifiant ni mot de passe",
 		"Renommer",
 		"Nom (20 caractères max.)",
 		"Nom : 1 à 20 caractères",
 		"Retirer",
 		"Retirer « $name » ?<br>Tu ne pourras plus te connecter avec ; les appareils connectés le restent.<br>Supprime-la aussi de ton gestionnaire de mots de passe.",
-		"Dernière Passkey et aucun mot de passe : tu ne pourras te connecter qu'avec un compte externe.",
 		"Cet appareil utilise cette Passkey et restera connecté.",
 		"Passkey retirée",
 		"Synchronisée sur tes appareils",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Limite de 10 Passkeys. Retires-en une inutilisée",
 		"Une Passkey existe déjà sur cet appareil ou gestionnaire",
 		"Passkey créée ! Utilise-la la prochaine fois",
-		"Confirme avec une Passkey existante",
 		"Suivant",
 		"Délai dépassé. Réessaie",
-		"Trop d'essais. Réessaie dans 15 minutes"
+		"Trop d'essais. Réessaie dans 5 minutes"
 	],
 	// JS
 	ok: ["OK", "Confirmer", "Bien sûr", "C'est exact"],

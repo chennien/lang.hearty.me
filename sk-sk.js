@@ -768,14 +768,13 @@ _h$["a"] = _h$["a"] || {
 		"Pridať Passkey",
 		"Žiadny Passkey",
 		"Pomoc",
-		"Passkey (prístupový kľúč) prihlasuje cez Face ID, odtlačok prsta alebo zámku obrazovky – bez účtu a hesla a bez rizika phishingu.<br><br>Passkey je uložený v zariadení alebo v správcovi hesiel (napr. Kľúčenka na iCloude, Správca hesiel Google). Hearty Journal uchováva len verejný kľúč, ktorým sa prihlásiť nedá.<br><br>Odstránenie Passkey neodhlási prihlásené zariadenia. Po zmene Hearty ID môže správca hesiel zobrazovať staré meno, prihlásenie to neovplyvní.",
+		"Passkey (prístupový kľúč) prihlasuje cez Face ID, odtlačok prsta alebo zámku obrazovky – bez účtu a hesla.<br><br>Passkey je uložený v zariadení alebo v správcovi hesiel (napr. Kľúčenka na iCloude, Správca hesiel Google). Hearty Journal uchováva len verejný kľúč, ktorým sa prihlásiť nedá.<br><br>Odstránenie Passkey neodhlási prihlásené zariadenia. Po zmene Hearty ID môže správca hesiel zobrazovať staré meno, prihlásenie to neovplyvní.",
 		"Prihlásenie bez účtu a hesla",
 		"Premenovať",
 		"Názov Passkey (max. 20 znakov)",
 		"Názov musí mať 1–20 znakov",
 		"Odstrániť",
 		"Odstrániť „$name“?<br>Potom sa ním neprihlásiš, prihlásené zariadenia zostanú prihlásené.<br>Zmaž ho aj zo správcu hesiel.",
-		"Posledný Passkey a účet nemá heslo. Potom sa prihlásiš len cez externý účet.",
 		"Toto zariadenie je prihlásené týmto Passkey a zostane prihlásené.",
 		"Passkey odstránený",
 		"Synchronizuje sa do ďalších zariadení",
@@ -790,10 +789,9 @@ _h$["a"] = _h$["a"] || {
 		"Limit Passkey (10), najprv odstráň nepoužívaný",
 		"V tomto zariadení alebo správcovi hesiel už Passkey existuje",
 		"Passkey vytvorený! Nabudúce sa prihlás ním",
-		"Potvrď totožnosť existujúcim Passkey",
 		"Ďalej",
 		"Časový limit vypršal, skús to znova",
-		"Príliš veľa pokusov, skús to o 15 minút"
+		"Príliš veľa pokusov, skús to o 5 minút"
 	],
 	// JS
 	ok: ["OK", "Áno", "Jasné", "Správne"],

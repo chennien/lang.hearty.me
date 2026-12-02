@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Aggiungi Passkey",
 		"Nessuna Passkey",
 		"Aiuto",
-		"Accedi con Face ID, impronta o blocco schermo, senza Hearty ID né password, al sicuro dal phishing.<br><br>Le Passkey stanno sul dispositivo o in un gestore di password (es. Portachiavi iCloud, Gestore delle password di Google). Hearty Journal conserva solo una chiave pubblica, inutile per accedere.<br><br>Rimuoverla non disconnette i dispositivi collegati. Dopo un cambio di Hearty ID potresti vedere il vecchio nome, ma l'accesso funziona.",
+		"Accedi con Face ID, impronta o blocco schermo, senza Hearty ID né password.<br><br>Le Passkey stanno sul dispositivo o in un gestore di password (es. Portachiavi iCloud, Gestore delle password di Google). Hearty Journal conserva solo una chiave pubblica, inutile per accedere.<br><br>Rimuoverla non disconnette i dispositivi collegati. Dopo un cambio di Hearty ID potresti vedere il vecchio nome, ma l'accesso funziona.",
 		"Accedi senza ID né password",
 		"Rinomina",
 		"Nome della Passkey (max 20 caratteri)",
 		"Nome: 1 ~ 20 caratteri",
 		"Rimuovi",
 		"Rimuovere «$name»?<br>Non potrai più accedere con essa; i dispositivi collegati restano connessi.<br>Eliminala anche dal gestore di password.",
-		"Ultima Passkey e nessuna password: potrai accedere solo con un account esterno.",
 		"Questo dispositivo usa questa Passkey e resterà connesso.",
 		"Passkey rimossa",
 		"Sincronizzata con gli altri dispositivi",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Limite di 10 Passkey. Rimuovine una inutilizzata",
 		"Esiste già una Passkey su questo dispositivo o gestore",
 		"Passkey creata! Usala la prossima volta",
-		"Conferma con una Passkey esistente",
 		"Avanti",
 		"Tempo scaduto. Riprova",
-		"Troppi tentativi. Riprova tra 15 minuti"
+		"Troppi tentativi. Riprova tra 5 minuti"
 	],
 	// JS
 	ok: ["OK", "Conferma", "Certo", "Esatto"],

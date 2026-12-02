@@ -769,14 +769,13 @@ _h$["a"] = _h$["a"] || {
 		"Magdagdag ng Passkey",
 		"Wala pang Passkey",
 		"Tulong",
-		"Sa Passkey, mag-sign in gamit ang Face ID, fingerprint o screen lock ng device. Walang ID o password, at ligtas sa phishing site.<br><br>Naka-store ang Passkey sa device mo o sa password manager (gaya ng iCloud Keychain o Google Password Manager). Public key lang ang itinatago ng Hearty Journal, na hindi magagamit para mag-sign in.<br><br>Hindi mag-sa-sign out ang mga naka-sign in na device kapag tinanggal ang Passkey. Pagkapalit ng Hearty ID, baka lumabas pa ang lumang pangalan sa password manager; walang epekto ito sa pag-sign in.",
+		"Sa Passkey, mag-sign in gamit ang Face ID, fingerprint o screen lock ng device. Walang ID o password.<br><br>Naka-store ang Passkey sa device mo o sa password manager (gaya ng iCloud Keychain o Google Password Manager). Public key lang ang itinatago ng Hearty Journal, na hindi magagamit para mag-sign in.<br><br>Hindi mag-sa-sign out ang mga naka-sign in na device kapag tinanggal ang Passkey. Pagkapalit ng Hearty ID, baka lumabas pa ang lumang pangalan sa password manager; walang epekto ito sa pag-sign in.",
 		"Mag-sign in nang walang ID o password",
 		"Palitan ang pangalan",
 		"Pangalan ng Passkey (hanggang 20 character)",
 		"Dapat 1 ~ 20 character ang pangalan",
 		"Tanggalin",
 		"Tanggalin ang \"$name\"?<br>Hindi na ito magagamit sa pag-sign in. Mananatiling naka-sign in ang mga device.<br>I-delete din ito sa password manager.",
-		"Huling Passkey mo ito at walang password ang account. Pagkatanggal, external account na lang ang pang-sign in.",
 		"Gamit ito ng device na ito; mananatiling naka-sign in pagkatanggal.",
 		"Natanggal ang Passkey",
 		"Naka-sync sa ibang device",
@@ -791,10 +790,9 @@ _h$["a"] = _h$["a"] || {
 		"Naabot ang limit (10). Tanggalin muna ang hindi ginagamit",
 		"May Passkey na sa device o password manager na ito",
 		"Nagawa ang Passkey! Gamitin ito sa susunod na pag-sign in",
-		"Kumpirmahin gamit ang dati mong Passkey",
 		"Susunod",
 		"Nag-time out, subukan ulit",
-		"Masyadong maraming maling subok. Subukan ulit sa 15 minuto"
+		"Masyadong maraming maling subok. Subukan ulit sa 5 minuto"
 	],
 	// JS
 	ok: ["Sige", "Oo", "Gawin natin", "Tama"],

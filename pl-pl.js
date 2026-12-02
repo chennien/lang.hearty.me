@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Dodaj Passkey",
 		"Brak Passkey",
 		"Pomoc",
-		"Loguj się przez Face ID, odcisk palca lub blokadę ekranu – bez Hearty ID i hasła, bezpiecznie wobec phishingu.<br><br>Klucze są na urządzeniu lub w menedżerze haseł (np. pęk kluczy iCloud, Menedżer haseł Google). Hearty Journal ma tylko klucz publiczny, bezużyteczny do logowania.<br><br>Usunięcie nie wylogowuje urządzeń. Po zmianie ID może widnieć stara nazwa – logowanie działa.",
+		"Loguj się przez Face ID, odcisk palca lub blokadę ekranu – bez Hearty ID i hasła.<br><br>Klucze są na urządzeniu lub w menedżerze haseł (np. pęk kluczy iCloud, Menedżer haseł Google). Hearty Journal ma tylko klucz publiczny, bezużyteczny do logowania.<br><br>Usunięcie nie wylogowuje urządzeń. Po zmianie ID może widnieć stara nazwa – logowanie działa.",
 		"Logowanie bez ID i hasła",
 		"Zmień nazwę",
 		"Nazwa (maks. 20 znaków)",
 		"Nazwa: 1–20 znaków",
 		"Usuń",
 		"Usunąć „$name”?<br>Nie zalogujesz się nim; zalogowane urządzenia pozostaną.<br>Usuń go też z menedżera haseł.",
-		"Ostatni klucz i brak hasła: potem tylko logowanie przez konto zewnętrzne.",
 		"To urządzenie używa tego klucza i pozostanie zalogowane.",
 		"Usunięto klucz Passkey",
 		"Synchronizowany z urządzeniami",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Limit 10 kluczy. Usuń nieużywany",
 		"Klucz już istnieje na tym urządzeniu lub w menedżerze",
 		"Klucz utworzony! Użyj go następnym razem",
-		"Potwierdź istniejącym kluczem",
 		"Dalej",
 		"Czas minął. Spróbuj ponownie",
-		"Za dużo prób. Spróbuj za 15 minut"
+		"Za dużo prób. Spróbuj za 5 minut"
 	],
 	// JS
 	ok: ["OK", "Potwierdź", "Oczywiście", "Zgadza się"],

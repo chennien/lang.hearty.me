@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Ongeza Passkey",
 		"Bado hakuna Passkey",
 		"Msaada",
-		"Ingia kwa Face ID, alama ya kidole au kufuli ya skrini, bila Hearty ID wala nenosiri, salama dhidi ya ulaghai (phishing).<br><br>Passkey huhifadhiwa kwenye kifaa au kidhibiti cha manenosiri (k.m. iCloud Keychain, Google Password Manager). Hearty Journal huhifadhi ufunguo wa umma tu, usioweza kutumika kuingia.<br><br>Kuiondoa hakutoi vifaa vilivyoingia. Ukibadilisha ID, jina la zamani linaweza kuonekana bila kuathiri kuingia.",
+		"Ingia kwa Face ID, alama ya kidole au kufuli ya skrini, bila Hearty ID wala nenosiri.<br><br>Passkey huhifadhiwa kwenye kifaa au kidhibiti cha manenosiri (k.m. iCloud Keychain, Google Password Manager). Hearty Journal huhifadhi ufunguo wa umma tu, usioweza kutumika kuingia.<br><br>Kuiondoa hakutoi vifaa vilivyoingia. Ukibadilisha ID, jina la zamani linaweza kuonekana bila kuathiri kuingia.",
 		"Ingia bila ID na nenosiri",
 		"Badilisha jina",
 		"Jina la Passkey (hadi herufi 20)",
 		"Jina: herufi 1 ~ 20",
 		"Ondoa",
 		"Ondoa \"$name\"?<br>Hutaweza tena kuingia nayo; vifaa vilivyoingia vitabaki.<br>Ifute pia kwenye kidhibiti cha manenosiri.",
-		"Passkey ya mwisho na hakuna nenosiri: baadaye ni akaunti ya nje pekee.",
 		"Kifaa hiki kinatumia Passkey hii na kitabaki kimeingia.",
 		"Passkey imeondolewa",
 		"Husawazishwa na vifaa vyako",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Kikomo ni Passkey 10. Ondoa isiyotumika",
 		"Kifaa au kidhibiti hiki tayari kina Passkey",
 		"Passkey imeundwa! Itumie wakati ujao",
-		"Thibitisha kwa Passkey iliyopo",
 		"Endelea",
 		"Muda umeisha. Jaribu tena",
-		"Majaribio mengi mno. Jaribu baada ya dakika 15"
+		"Majaribio mengi mno. Jaribu baada ya dakika 5"
 	],
 	// JS
 	ok: ["Sawa", "Thibitisha", "Bila shaka", "Sahihi"],

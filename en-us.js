@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Add Passkey", 
 		"No Passkeys yet", 
 		"Help", 
-		"Sign in with Face ID, fingerprint or screen lock — no ID or password needed, and safe from phishing.<br><br>Passkeys live on your device or in a password manager (e.g. iCloud Keychain, Google Password Manager). Hearty Journal only keeps a public key, which can't be used to sign in.<br><br>Removing a Passkey won't sign out signed-in devices. After changing your Hearty ID, your password manager may show the old name; sign-in still works.", 
+		"Sign in with Face ID, fingerprint or screen lock — no ID or password needed.<br><br>Passkeys live on your device or in a password manager (e.g. iCloud Keychain, Google Password Manager). Hearty Journal only keeps a public key, which can't be used to sign in.<br><br>Removing a Passkey won't sign out signed-in devices. After changing your Hearty ID, your password manager may show the old name; sign-in still works.", 
 		"Sign in without ID or password", 
 		"Rename", 
 		"Passkey name (up to 20 chars)", 
 		"Name: 1 ~ 20 chars", 
 		"Remove", 
 		"Remove \"$name\"?<br>You won't be able to sign in with it. Signed-in devices stay signed in.<br>Also delete it from your password manager.", 
-		"This is your last Passkey and you have no password. You'll only be able to sign in with an external account.", 
 		"This device uses this Passkey and will stay signed in.", 
 		"Passkey removed", 
 		"Syncs to your other devices", 
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Limit of 10 Passkeys reached. Remove an unused one first", 
 		"A Passkey already exists on this device or password manager", 
 		"Passkey created! Use it next time", 
-		"Verify with an existing Passkey", 
 		"Next", 
 		"Timed out. Try again", 
-		"Too many attempts. Try again in 15 minutes"
+		"Too many attempts. Try again in 5 minutes"
 	], 
 	// JS
 	ok: ["OK", "Confirm", "Of course", "Correct"], 

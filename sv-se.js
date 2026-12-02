@@ -768,14 +768,13 @@ _h$["a"] = _h$["a"] || {
 		"Lägg till Passkey",
 		"Ingen Passkey än",
 		"Hjälp",
-		"Med en Passkey loggar du in med enhetens Face ID, fingeravtryck eller skärmlås – utan konto och lösenord, skyddad mot nätfiske.<br><br>Passkeyn sparas på din enhet eller i en lösenordshanterare (t.ex. iCloud-nyckelring, Googles lösenordshanterare). Hearty Journal sparar bara en offentlig nyckel som inte kan användas för att logga in.<br><br>Att ta bort en Passkey loggar inte ut inloggade enheter. Efter byte av Hearty ID kan lösenordshanteraren visa det gamla namnet; inloggningen påverkas inte.",
+		"Med en Passkey loggar du in med enhetens Face ID, fingeravtryck eller skärmlås – utan konto och lösenord.<br><br>Passkeyn sparas på din enhet eller i en lösenordshanterare (t.ex. iCloud-nyckelring, Googles lösenordshanterare). Hearty Journal sparar bara en offentlig nyckel som inte kan användas för att logga in.<br><br>Att ta bort en Passkey loggar inte ut inloggade enheter. Efter byte av Hearty ID kan lösenordshanteraren visa det gamla namnet; inloggningen påverkas inte.",
 		"Logga in utan konto och lösenord",
 		"Byt namn",
 		"Passkey-namn (max 20 tecken)",
 		"Namnet ska ha 1–20 tecken",
 		"Ta bort",
 		"Ta bort ”$name”?<br>Du kan sedan inte logga in med den. Inloggade enheter loggas inte ut.<br>Ta även bort den i lösenordshanteraren.",
-		"Din sista Passkey, och kontot saknar lösenord. Sedan kan du bara logga in med externt konto.",
 		"Enheten är inloggad med denna Passkey och förblir inloggad.",
 		"Passkey borttagen",
 		"Synkas till andra enheter",
@@ -790,10 +789,9 @@ _h$["a"] = _h$["a"] || {
 		"Max 10 Passkeys, ta bort en du inte använder",
 		"Denna enhet eller lösenordshanterare har redan en Passkey",
 		"Passkey skapad! Nästa gång kan du logga in med den",
-		"Bekräfta med en befintlig Passkey",
 		"Nästa",
 		"Tiden gick ut, försök igen",
-		"För många försök, försök igen om 15 minuter"
+		"För många försök, försök igen om 5 minuter"
 	],
 	// JS
 	ok: ["Okej", "Ja", "Kör", "Stämmer"],

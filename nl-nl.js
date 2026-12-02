@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Passkey toevoegen",
 		"Nog geen Passkeys",
 		"Hulp",
-		"Log in met Face ID, vingerafdruk of schermvergrendeling, zonder Hearty ID en wachtwoord, veilig tegen phishing.<br><br>Passkeys staan op je apparaat of in een wachtwoordmanager (bijv. iCloud-sleutelhanger, Google Wachtwoordmanager). Hearty Journal bewaart alleen een openbare sleutel, onbruikbaar om in te loggen.<br><br>Verwijderen logt apparaten niet uit. Na een ID-wijziging kan de oude naam nog verschijnen; inloggen werkt gewoon.",
+		"Log in met Face ID, vingerafdruk of schermvergrendeling, zonder Hearty ID en wachtwoord.<br><br>Passkeys staan op je apparaat of in een wachtwoordmanager (bijv. iCloud-sleutelhanger, Google Wachtwoordmanager). Hearty Journal bewaart alleen een openbare sleutel, onbruikbaar om in te loggen.<br><br>Verwijderen logt apparaten niet uit. Na een ID-wijziging kan de oude naam nog verschijnen; inloggen werkt gewoon.",
 		"Inloggen zonder ID en wachtwoord",
 		"Naam wijzigen",
 		"Passkey-naam (max. 20 tekens)",
 		"Naam: 1 ~ 20 tekens",
 		"Verwijderen",
 		"‘$name’ verwijderen?<br>Je kunt er niet meer mee inloggen; ingelogde apparaten blijven ingelogd.<br>Verwijder hem ook uit je wachtwoordmanager.",
-		"Laatste Passkey en geen wachtwoord: daarna kun je alleen met een extern account inloggen.",
 		"Dit apparaat gebruikt deze Passkey en blijft ingelogd.",
 		"Passkey verwijderd",
 		"Gesynchroniseerd met je apparaten",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Max. 10 Passkeys. Verwijder eerst een ongebruikte",
 		"Er is al een Passkey op dit apparaat of in deze manager",
 		"Passkey aangemaakt! Gebruik hem volgende keer",
-		"Bevestig met een bestaande Passkey",
 		"Volgende",
 		"Time-out. Probeer opnieuw",
-		"Te veel pogingen. Probeer over 15 minuten opnieuw"
+		"Te veel pogingen. Probeer over 5 minuten opnieuw"
 	],
 	// JS
 	ok: ["OK", "Bevestigen", "Natuurlijk", "Klopt"],

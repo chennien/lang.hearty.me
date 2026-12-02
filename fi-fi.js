@@ -768,14 +768,13 @@ _h$["a"] = _h$["a"] || {
 		"Lisää Passkey",
 		"Ei Passkeytä",
 		"Ohje",
-		"Passkeyllä kirjaudut laitteen Face ID:llä, sormenjäljellä tai näytön lukituksella ilman tunnusta ja salasanaa, suojassa tietojenkalastelulta.<br><br>Passkey tallennetaan laitteeseesi tai salasanojen hallintaan (kuten iCloud-avainnippu tai Googlen salasanojen ylläpito). Hearty Journal tallentaa vain julkisen avaimen, jolla ei voi kirjautua.<br><br>Passkeyn poistaminen ei kirjaa ulos kirjautuneita laitteita. Hearty ID:n vaihdon jälkeen salasanojen hallinta voi näyttää vanhan nimen; se ei vaikuta kirjautumiseen.",
+		"Passkeyllä kirjaudut laitteen Face ID:llä, sormenjäljellä tai näytön lukituksella ilman tunnusta ja salasanaa.<br><br>Passkey tallennetaan laitteeseesi tai salasanojen hallintaan (kuten iCloud-avainnippu tai Googlen salasanojen ylläpito). Hearty Journal tallentaa vain julkisen avaimen, jolla ei voi kirjautua.<br><br>Passkeyn poistaminen ei kirjaa ulos kirjautuneita laitteita. Hearty ID:n vaihdon jälkeen salasanojen hallinta voi näyttää vanhan nimen; se ei vaikuta kirjautumiseen.",
 		"Kirjaudu ilman tunnusta ja salasanaa",
 		"Nimeä uudelleen",
 		"Passkeyn nimi (enintään 20 merkkiä)",
 		"Nimessä on oltava 1–20 merkkiä",
 		"Poista",
 		"Poistetaanko ”$name”?<br>Sillä ei voi enää kirjautua. Kirjautuneet laitteet eivät kirjaudu ulos.<br>Poista se myös salasanojen hallinnasta.",
-		"Viimeinen Passkeysi, eikä tilillä ole salasanaa. Sen jälkeen kirjautuminen vain ulkoisella tilillä.",
 		"Laite on kirjautunut tällä Passkeyllä ja pysyy kirjautuneena.",
 		"Passkey poistettu",
 		"Synkronoituu muihin laitteisiin",
@@ -790,10 +789,9 @@ _h$["a"] = _h$["a"] || {
 		"Passkey-raja (10) täynnä, poista ensin tarpeeton",
 		"Laitteessa tai salasanojen hallinnassa on jo Passkey",
 		"Passkey luotu! Voit kirjautua sillä ensi kerralla",
-		"Vahvista henkilöllisyytesi olemassa olevalla Passkeyllä",
 		"Seuraava",
 		"Aikakatkaisu, yritä uudelleen",
-		"Liian monta yritystä, yritä 15 minuutin kuluttua"
+		"Liian monta yritystä, yritä 5 minuutin kuluttua"
 	],
 	// JS
 	ok: ["OK", "Kyllä", "Tehdään niin", "Oikein"],

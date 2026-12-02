@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Tambah Passkey",
 		"Belum ada Passkey",
 		"Bantuan",
-		"Masuk dengan Face ID, sidik jari, atau kunci layar, tanpa Hearty ID dan kata sandi, aman dari phishing.<br><br>Passkey disimpan di perangkat atau pengelola sandi (mis. Rantai Kunci iCloud, Pengelola Sandi Google). Hearty Journal hanya menyimpan kunci publik yang tak bisa dipakai masuk.<br><br>Menghapus Passkey tidak mengeluarkan perangkat yang sudah masuk. Setelah ganti Hearty ID, nama lama mungkin masih tampil; masuk tetap berfungsi.",
+		"Masuk dengan Face ID, sidik jari, atau kunci layar, tanpa Hearty ID dan kata sandi.<br><br>Passkey disimpan di perangkat atau pengelola sandi (mis. Rantai Kunci iCloud, Pengelola Sandi Google). Hearty Journal hanya menyimpan kunci publik yang tak bisa dipakai masuk.<br><br>Menghapus Passkey tidak mengeluarkan perangkat yang sudah masuk. Setelah ganti Hearty ID, nama lama mungkin masih tampil; masuk tetap berfungsi.",
 		"Masuk tanpa ID dan kata sandi",
 		"Ganti nama",
 		"Nama Passkey (maks. 20 karakter)",
 		"Nama: 1 ~ 20 karakter",
 		"Hapus",
 		"Hapus \"$name\"?<br>Kamu tak bisa lagi masuk dengannya; perangkat yang sudah masuk tetap masuk.<br>Hapus juga dari pengelola sandimu.",
-		"Ini Passkey terakhir dan belum ada kata sandi. Kamu hanya bisa masuk dengan akun eksternal.",
 		"Perangkat ini memakai Passkey ini dan tetap masuk.",
 		"Passkey dihapus",
 		"Tersinkron ke perangkat lain",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Batas 10 Passkey. Hapus yang tak dipakai dulu",
 		"Perangkat atau pengelola sandi ini sudah memiliki Passkey",
 		"Passkey dibuat! Gunakan lain kali",
-		"Konfirmasi dengan Passkey yang ada",
 		"Berikutnya",
 		"Waktu habis. Coba lagi",
-		"Terlalu banyak percobaan. Coba lagi dalam 15 menit"
+		"Terlalu banyak percobaan. Coba lagi dalam 5 menit"
 	],
 	// JS
 	ok: ["Oke", "Konfirmasi", "Tentu saja", "Benar"],

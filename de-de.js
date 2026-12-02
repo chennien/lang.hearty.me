@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Passkey hinzufügen",
 		"Keine Passkeys",
 		"Hilfe",
-		"Melde dich per Face ID, Fingerabdruck oder Bildschirmsperre an – ohne Hearty ID und Passwort, sicher vor Phishing.<br><br>Passkeys liegen auf deinem Gerät oder im Passwortmanager (z. B. iCloud-Schlüsselbund, Google Passwortmanager). Hearty Journal speichert nur einen öffentlichen Schlüssel, der keine Anmeldung erlaubt.<br><br>Entfernen meldet angemeldete Geräte nicht ab. Nach einer ID-Änderung zeigt der Passwortmanager evtl. den alten Namen – die Anmeldung klappt trotzdem.",
+		"Melde dich per Face ID, Fingerabdruck oder Bildschirmsperre an – ohne Hearty ID und Passwort.<br><br>Passkeys liegen auf deinem Gerät oder im Passwortmanager (z. B. iCloud-Schlüsselbund, Google Passwortmanager). Hearty Journal speichert nur einen öffentlichen Schlüssel, der keine Anmeldung erlaubt.<br><br>Entfernen meldet angemeldete Geräte nicht ab. Nach einer ID-Änderung zeigt der Passwortmanager evtl. den alten Namen – die Anmeldung klappt trotzdem.",
 		"Anmelden ohne ID und Passwort",
 		"Umbenennen",
 		"Passkey-Name (max. 20 Zeichen)",
 		"Name: 1 ~ 20 Zeichen",
 		"Entfernen",
 		"„$name“ wirklich entfernen?<br>Eine Anmeldung damit ist dann nicht mehr möglich; angemeldete Geräte bleiben angemeldet.<br>Lösche ihn auch im Passwortmanager.",
-		"Dein letzter Passkey, und es gibt kein Passwort. Danach nur noch Anmeldung per externem Konto.",
 		"Dieses Gerät nutzt diesen Passkey und bleibt nach dem Entfernen angemeldet.",
 		"Passkey entfernt",
 		"Mit anderen Geräten synchronisiert",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Max. 10 Passkeys. Entferne zuerst einen ungenutzten",
 		"Auf diesem Gerät/Passwortmanager existiert bereits ein Passkey",
 		"Passkey erstellt! Nächstes Mal damit anmelden",
-		"Mit vorhandenem Passkey bestätigen",
 		"Weiter",
 		"Zeit abgelaufen. Bitte erneut versuchen",
-		"Zu viele Fehlversuche. In 15 Minuten erneut versuchen"
+		"Zu viele Fehlversuche. In 5 Minuten erneut versuchen"
 	],
 	// JS
 	ok: ["OK", "Bestätigen", "Natürlich", "Richtig"],

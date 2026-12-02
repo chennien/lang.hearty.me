@@ -768,14 +768,13 @@ _h$["a"] = _h$["a"] || {
 		"Legg til Passkey",
 		"Ingen Passkey ennå",
 		"Hjelp",
-		"En Passkey (tilgangsnøkkel) logger deg inn med Face ID, fingeravtrykk eller skjermlåsen på enheten – uten konto og passord, og uten fare for phishing.<br><br>Passkey-en lagres på enheten eller i passordbehandleren (f.eks. iCloud-nøkkelring, Googles passordbehandler). Hearty Journal lagrer bare den offentlige nøkkelen, som ikke kan brukes til å logge inn.<br><br>Å fjerne en Passkey logger ikke ut innloggede enheter. Etter endring av Hearty ID kan passordbehandleren vise det gamle navnet; innloggingen påvirkes ikke.",
+		"En Passkey (tilgangsnøkkel) logger deg inn med Face ID, fingeravtrykk eller skjermlåsen på enheten – uten konto og passord.<br><br>Passkey-en lagres på enheten eller i passordbehandleren (f.eks. iCloud-nøkkelring, Googles passordbehandler). Hearty Journal lagrer bare den offentlige nøkkelen, som ikke kan brukes til å logge inn.<br><br>Å fjerne en Passkey logger ikke ut innloggede enheter. Etter endring av Hearty ID kan passordbehandleren vise det gamle navnet; innloggingen påvirkes ikke.",
 		"Logg inn uten konto og passord",
 		"Gi nytt navn",
 		"Navn på Passkey (maks 20 tegn)",
 		"Navnet må ha 1–20 tegn",
 		"Fjern",
 		"Fjerne «$name»?<br>Du kan ikke lenger logge inn med den, innloggede enheter forblir innlogget.<br>Slett den også i passordbehandleren.",
-		"Din siste Passkey, og kontoen har ikke passord. Deretter kan du bare logge inn med ekstern konto.",
 		"Enheten er logget inn med denne Passkey-en og forblir innlogget.",
 		"Passkey fjernet",
 		"Synkroniseres til andre enheter",
@@ -790,10 +789,9 @@ _h$["a"] = _h$["a"] || {
 		"Grensen for Passkey (10) er nådd, fjern en ubrukt først",
 		"Denne enheten eller passordbehandleren har allerede en Passkey",
 		"Passkey opprettet! Bruk den neste gang",
-		"Bekreft identiteten med en eksisterende Passkey",
 		"Neste",
 		"Tidsavbrudd, prøv igjen",
-		"For mange forsøk, prøv igjen om 15 minutter"
+		"For mange forsøk, prøv igjen om 5 minutter"
 	],
 	// JS
 	ok: ["OK", "Ja", "Gjerne", "Riktig"],

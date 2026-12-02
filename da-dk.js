@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Tilføj adgangsnøgle",
 		"Ingen adgangsnøgler",
 		"Hjælp",
-		"Med en adgangsnøgle logger du ind med enhedens Face ID, fingeraftryk eller skærmlås – uden ID og adgangskode, og beskyttet mod phishing.<br><br>Adgangsnøgler gemmes på din enhed eller i en adgangskodeadministrator (fx iCloud-nøglering eller Google Adgangskodeadministrator). Hearty Journal gemmer kun en offentlig nøgle, som ikke kan bruges til at logge ind.<br><br>Fjerner du en adgangsnøgle, logges indloggede enheder ikke ud. Skifter du Hearty ID, kan adgangskodeadministratoren vise det gamle navn; det påvirker ikke login.",
+		"Med en adgangsnøgle logger du ind med enhedens Face ID, fingeraftryk eller skærmlås – uden ID og adgangskode.<br><br>Adgangsnøgler gemmes på din enhed eller i en adgangskodeadministrator (fx iCloud-nøglering eller Google Adgangskodeadministrator). Hearty Journal gemmer kun en offentlig nøgle, som ikke kan bruges til at logge ind.<br><br>Fjerner du en adgangsnøgle, logges indloggede enheder ikke ud. Skifter du Hearty ID, kan adgangskodeadministratoren vise det gamle navn; det påvirker ikke login.",
 		"Log ind uden ID og adgangskode",
 		"Omdøb",
 		"Navn på adgangsnøgle (op til 20 tegn)",
 		"Navnet skal være 1-20 tegn",
 		"Fjern",
 		"Fjern \"$name\"?<br>Du kan ikke længere logge ind med den. Indloggede enheder forbliver logget ind.<br>Slet den også i din adgangskodeadministrator.",
-		"Din sidste adgangsnøgle, og kontoen har ingen adgangskode. Derefter kun login med ekstern konto.",
 		"Enheden er logget ind med adgangsnøglen og forbliver logget ind.",
 		"Adgangsnøgle fjernet",
 		"Synkroniseres til dine andre enheder",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Maks. 10 adgangsnøgler. Fjern en, du ikke bruger",
 		"Enheden eller adgangskodeadministratoren har allerede en adgangsnøgle",
 		"Adgangsnøgle oprettet! Brug den næste gang",
-		"Bekræft med en eksisterende adgangsnøgle",
 		"Næste",
 		"Timeout. Prøv igen",
-		"For mange forsøg. Prøv igen om 15 minutter"
+		"For mange forsøg. Prøv igen om 5 minutter"
 	],
 	// JS
 	ok: ["OK", "Bekræft", "Selvfølgelig", "Korrekt"],

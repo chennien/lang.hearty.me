@@ -769,14 +769,13 @@ _h$["a"] = _h$["a"] || {
 		"Añadir Passkey",
 		"Sin Passkeys",
 		"Ayuda",
-		"Inicia sesión con Face ID, huella o bloqueo de pantalla, sin Hearty ID ni contraseña y a salvo del phishing.<br><br>Las Passkeys se guardan en tu dispositivo o gestor de contraseñas (p. ej. Llavero de iCloud, Gestor de contraseñas de Google). Hearty Journal solo guarda una clave pública, inútil para entrar.<br><br>Eliminarla no cierra sesiones abiertas. Si cambias tu Hearty ID, el gestor puede mostrar el nombre anterior; no afecta al acceso.",
+		"Inicia sesión con Face ID, huella o bloqueo de pantalla, sin Hearty ID ni contraseña.<br><br>Las Passkeys se guardan en tu dispositivo o gestor de contraseñas (p. ej. Llavero de iCloud, Gestor de contraseñas de Google). Hearty Journal solo guarda una clave pública, inútil para entrar.<br><br>Eliminarla no cierra sesiones abiertas. Si cambias tu Hearty ID, el gestor puede mostrar el nombre anterior; no afecta al acceso.",
 		"Entra sin ID ni contraseña",
 		"Cambiar nombre",
 		"Nombre (máx. 20 caracteres)",
 		"Nombre: de 1 a 20 caracteres",
 		"Eliminar",
 		"¿Eliminar «$name»?<br>Ya no podrás entrar con ella; las sesiones abiertas seguirán.<br>Bórrala también de tu gestor de contraseñas.",
-		"Es tu última Passkey y no tienes contraseña. Solo podrás entrar con una cuenta externa.",
 		"Este dispositivo usa esta Passkey y seguirá con la sesión iniciada.",
 		"Passkey eliminada",
 		"Sincronizada con tus dispositivos",
@@ -791,10 +790,9 @@ _h$["a"] = _h$["a"] || {
 		"Límite de 10 Passkeys. Elimina alguna que no uses",
 		"Ya existe una Passkey en este dispositivo o gestor",
 		"¡Passkey creada! Úsala la próxima vez",
-		"Confirma con una Passkey existente",
 		"Siguiente",
 		"Tiempo agotado. Reinténtalo",
-		"Demasiados intentos. Prueba en 15 minutos"
+		"Demasiados intentos. Prueba en 5 minutos"
 	],
 	// JS
 	ok: ["Aceptar", "Sí", "¡Hecho!", "Correcto"],

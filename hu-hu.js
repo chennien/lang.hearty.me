@@ -768,14 +768,13 @@ _h$["a"] = _h$["a"] || {
 		"Passkey hozzáadása",
 		"Nincs passkey",
 		"Súgó",
-		"A passkey (hozzáférési kulcs) a készülék Face ID-jával, ujjlenyomatával vagy képernyőzárával jelentkeztet be, fiók és jelszó nélkül, adathalászat ellen védetten.<br><br>A passkey a készülékeden vagy a jelszókezelődben (pl. iCloud-kulcskarika, Google Jelszókezelő) tárolódik, a Hearty Journal csak egy bejelentkezésre alkalmatlan nyilvános kulcsot őriz.<br><br>A passkey eltávolítása nem jelentkezteti ki a bejelentkezett készülékeket. A Hearty ID módosítása után a jelszókezelő a régi nevet mutathatja, ez nem befolyásolja a bejelentkezést.",
+		"A passkey (hozzáférési kulcs) a készülék Face ID-jával, ujjlenyomatával vagy képernyőzárával jelentkeztet be, fiók és jelszó nélkül.<br><br>A passkey a készülékeden vagy a jelszókezelődben (pl. iCloud-kulcskarika, Google Jelszókezelő) tárolódik, a Hearty Journal csak egy bejelentkezésre alkalmatlan nyilvános kulcsot őriz.<br><br>A passkey eltávolítása nem jelentkezteti ki a bejelentkezett készülékeket. A Hearty ID módosítása után a jelszókezelő a régi nevet mutathatja, ez nem befolyásolja a bejelentkezést.",
 		"Belépés fiók és jelszó nélkül",
 		"Átnevezés",
 		"Passkey neve (max. 20 karakter)",
 		"A név 1–20 karakter legyen",
 		"Eltávolítás",
 		"Eltávolítod: „$name”?<br>Ezután nem léphetsz be vele; a bejelentkezett készülékek bejelentkezve maradnak.<br>A jelszókezelőből is töröld.",
-		"Ez az utolsó passkey-ed, és nincs jelszavad; utána csak külső fiókkal léphetsz be.",
 		"Ez a készülék ezzel a passkey-jel van bejelentkezve, és az is marad.",
 		"Passkey eltávolítva",
 		"Szinkronizálódik más készülékekre",
@@ -790,10 +789,9 @@ _h$["a"] = _h$["a"] || {
 		"Passkey-korlát (10), előbb távolíts el egy nem használtat",
 		"Ezen a készüléken vagy jelszókezelőben már van passkey",
 		"Passkey létrehozva! Legközelebb bejelentkezhetsz vele",
-		"Erősítsd meg magad egy meglévő passkey-jel",
 		"Tovább",
 		"Időtúllépés, próbáld újra",
-		"Túl sok próbálkozás, próbáld újra 15 perc múlva"
+		"Túl sok próbálkozás, próbáld újra 5 perc múlva"
 	],
 	// JS
 	ok: ["OK", "Igen", "Rendben", "Helyes"],

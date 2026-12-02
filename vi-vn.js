@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Thêm Passkey",
 		"Chưa có Passkey",
 		"Trợ giúp",
-		"Đăng nhập bằng Face ID, vân tay hoặc khóa màn hình, không cần Hearty ID và mật khẩu, an toàn trước lừa đảo.<br><br>Passkey lưu trên thiết bị hoặc trình quản lý mật khẩu (vd. Chuỗi khóa iCloud, Trình quản lý mật khẩu của Google). Hearty Journal chỉ lưu khóa công khai, không dùng để đăng nhập được.<br><br>Xóa Passkey không đăng xuất thiết bị đang dùng. Sau khi đổi ID, tên cũ có thể vẫn hiện nhưng không ảnh hưởng đăng nhập.",
+		"Đăng nhập bằng Face ID, vân tay hoặc khóa màn hình, không cần Hearty ID và mật khẩu.<br><br>Passkey lưu trên thiết bị hoặc trình quản lý mật khẩu (vd. Chuỗi khóa iCloud, Trình quản lý mật khẩu của Google). Hearty Journal chỉ lưu khóa công khai, không dùng để đăng nhập được.<br><br>Xóa Passkey không đăng xuất thiết bị đang dùng. Sau khi đổi ID, tên cũ có thể vẫn hiện nhưng không ảnh hưởng đăng nhập.",
 		"Đăng nhập không cần ID và mật khẩu",
 		"Đổi tên",
 		"Tên Passkey (tối đa 20 ký tự)",
 		"Tên: 1 ~ 20 ký tự",
 		"Xóa",
 		"Xóa \"$name\"?<br>Bạn sẽ không đăng nhập bằng nó được nữa; thiết bị đang dùng vẫn giữ đăng nhập.<br>Hãy xóa cả trong trình quản lý mật khẩu.",
-		"Passkey cuối cùng và chưa có mật khẩu: sau đó chỉ đăng nhập được bằng tài khoản bên ngoài.",
 		"Thiết bị này đang dùng Passkey này và vẫn giữ đăng nhập.",
 		"Đã xóa Passkey",
 		"Đồng bộ với thiết bị khác",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Tối đa 10 Passkey. Hãy xóa cái không dùng",
 		"Thiết bị/trình quản lý này đã có Passkey",
 		"Đã tạo Passkey! Dùng nó cho lần sau",
-		"Xác nhận bằng Passkey hiện có",
 		"Tiếp",
 		"Hết thời gian. Thử lại nhé",
-		"Thất bại quá nhiều lần. Thử lại sau 15 phút"
+		"Thất bại quá nhiều lần. Thử lại sau 5 phút"
 	],
 	// JS
 	ok: ["Đồng ý", "Xác nhận", "Tất nhiên", "Đúng"],

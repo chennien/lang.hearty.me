@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Passkey ekle",
 		"Henüz Passkey yok",
 		"Yardım",
-		"Face ID, parmak izi veya ekran kilidiyle giriş yap; Hearty ID ve şifre gerekmez, kimlik avına karşı güvenlisin.<br><br>Passkey'ler cihazında veya şifre yöneticisinde (ör. iCloud Anahtar Zinciri, Google Şifre Yöneticisi) saklanır. Hearty Journal yalnızca girişte kullanılamayan bir açık anahtar tutar.<br><br>Kaldırmak açık oturumları kapatmaz. ID değişikliğinden sonra eski ad görünebilir; girişi etkilemez.",
+		"Face ID, parmak izi veya ekran kilidiyle giriş yap; Hearty ID ve şifre gerekmez.<br><br>Passkey'ler cihazında veya şifre yöneticisinde (ör. iCloud Anahtar Zinciri, Google Şifre Yöneticisi) saklanır. Hearty Journal yalnızca girişte kullanılamayan bir açık anahtar tutar.<br><br>Kaldırmak açık oturumları kapatmaz. ID değişikliğinden sonra eski ad görünebilir; girişi etkilemez.",
 		"ID ve şifresiz giriş",
 		"Yeniden adlandır",
 		"Passkey adı (en fazla 20 karakter)",
 		"Ad: 1 ~ 20 karakter",
 		"Kaldır",
 		"“$name” kaldırılsın mı?<br>Artık bununla giriş yapamazsın; açık oturumlar kalır.<br>Şifre yöneticinden de sil.",
-		"Son Passkey ve şifre yok: sonra yalnızca harici hesapla giriş yapabilirsin.",
 		"Bu cihaz bu Passkey'i kullanıyor; oturum açık kalır.",
 		"Passkey kaldırıldı",
 		"Cihazlarınla eşzamanlanır",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"En fazla 10 Passkey. Kullanılmayanı kaldır",
 		"Bu cihazda veya yöneticide zaten Passkey var",
 		"Passkey oluşturuldu! Sonraki girişte kullan",
-		"Mevcut Passkey ile doğrula",
 		"İleri",
 		"Zaman aşımı. Tekrar dene",
-		"Çok fazla deneme. 15 dakika sonra dene"
+		"Çok fazla deneme. 5 dakika sonra dene"
 	],
 	// JS
 	ok: ["Tamam", "Onayla", "Elbette", "Doğru"],

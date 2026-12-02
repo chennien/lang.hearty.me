@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Adaugă Passkey",
 		"Niciun Passkey",
 		"Ajutor",
-		"Conectează-te cu Face ID, amprenta sau blocarea ecranului, fără Hearty ID și parolă, protejat de phishing.<br><br>Passkey-urile stau pe dispozitiv sau în managerul de parole (ex. Portchei iCloud, Managerul de parole Google). Hearty Journal păstrează doar o cheie publică, inutilă pentru conectare.<br><br>Eliminarea nu deconectează dispozitivele. După schimbarea ID-ului poate apărea numele vechi, fără efect asupra conectării.",
+		"Conectează-te cu Face ID, amprenta sau blocarea ecranului, fără Hearty ID și parolă.<br><br>Passkey-urile stau pe dispozitiv sau în managerul de parole (ex. Portchei iCloud, Managerul de parole Google). Hearty Journal păstrează doar o cheie publică, inutilă pentru conectare.<br><br>Eliminarea nu deconectează dispozitivele. După schimbarea ID-ului poate apărea numele vechi, fără efect asupra conectării.",
 		"Conectare fără ID și parolă",
 		"Redenumește",
 		"Nume (max. 20 caractere)",
 		"Nume: 1–20 caractere",
 		"Elimină",
 		"Elimini „$name”?<br>Nu te vei mai putea conecta cu el; dispozitivele conectate rămân conectate.<br>Șterge-l și din managerul de parole.",
-		"Ultimul Passkey și fără parolă: apoi doar cu cont extern.",
 		"Dispozitivul folosește acest Passkey și rămâne conectat.",
 		"Passkey eliminat",
 		"Sincronizat cu dispozitivele tale",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Limită de 10 Passkey-uri. Elimină unul nefolosit",
 		"Există deja un Passkey pe acest dispozitiv sau manager",
 		"Passkey creat! Folosește-l data viitoare",
-		"Confirmă cu un Passkey existent",
 		"Următorul",
 		"Timpul a expirat. Încearcă din nou",
-		"Prea multe încercări. Reîncearcă peste 15 minute"
+		"Prea multe încercări. Reîncearcă peste 5 minute"
 	],
 	// JS
 	ok: ["OK", "Confirmă", "Desigur", "Corect"],

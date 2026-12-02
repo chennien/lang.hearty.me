@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Ƙara Passkey",
 		"Babu Passkey tukuna",
 		"Taimako",
-		"Passkey yana ba ka damar shiga da Face ID, zanen yatsa ko makullin allon na'urarka, ba tare da ID ko kalmar sirri ba, kuma da kariya daga zamba.<br><br>Ana ajiye Passkey a na'urarka ko a manajan kalmar sirri (kamar iCloud Keychain ko Google Password Manager). Hearty Journal yana ajiye maɓallin jama'a kawai, wanda ba zai iya shiga ba.<br><br>Cire Passkey ba zai fitar da na'urorin da suka shiga ba. Bayan canza Hearty ID, manajan kalmar sirri na iya nuna tsohon suna; ba zai shafi shiga ba.",
+		"Passkey yana ba ka damar shiga da Face ID, zanen yatsa ko makullin allon na'urarka, ba tare da ID ko kalmar sirri ba.<br><br>Ana ajiye Passkey a na'urarka ko a manajan kalmar sirri (kamar iCloud Keychain ko Google Password Manager). Hearty Journal yana ajiye maɓallin jama'a kawai, wanda ba zai iya shiga ba.<br><br>Cire Passkey ba zai fitar da na'urorin da suka shiga ba. Bayan canza Hearty ID, manajan kalmar sirri na iya nuna tsohon suna; ba zai shafi shiga ba.",
 		"Shiga ba tare da ID ko kalmar sirri ba",
 		"Canza suna",
 		"Sunan Passkey (har haruffa 20)",
 		"Suna ya zama haruffa 1 ~ 20",
 		"Cire",
 		"Cire \"$name\"?<br>Ba za ka iya shiga da shi ba kuma. Na'urorin da suka shiga za su ci gaba.<br>Goge shi daga manajan kalmar sirri ma.",
-		"Passkey ta ƙarshe ce, kuma asusun ba shi da kalmar sirri. Bayan cirewa, asusun waje kawai za ka shiga da shi.",
 		"Wannan na'ura ta shiga da wannan Passkey. Za ta ci gaba bayan cirewa.",
 		"An cire Passkey",
 		"Yana daidaitawa zuwa sauran na'urorinka",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Iyakar Passkey (10). Cire wanda ba ka amfani da shi",
 		"An riga an ƙirƙiri Passkey a wannan na'ura ko manajan kalmar sirri",
 		"An ƙirƙiri Passkey! Za ka iya shiga da shi nan gaba",
-		"Tabbatar da Passkey da ke akwai",
 		"Na gaba",
 		"Lokaci ya ƙare. Sake gwadawa",
-		"Ƙoƙari da yawa. Sake gwadawa bayan minti 15"
+		"Ƙoƙari da yawa. Sake gwadawa bayan minti 5"
 	],
 	// JS
 	ok: ["To", "Tabbatar", "Tabbas", "Daidai"],

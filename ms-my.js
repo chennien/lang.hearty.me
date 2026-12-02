@@ -767,14 +767,13 @@ _h$["a"] = _h$["a"] || {
 		"Tambah Passkey",
 		"Belum ada Passkey",
 		"Bantuan",
-		"Passkey (kunci laluan) membolehkan log masuk dengan Face ID, cap jari atau kunci skrin peranti, tanpa Hearty ID dan kata laluan, serta selamat daripada pancingan data.<br><br>Passkey disimpan di peranti atau pengurus kata laluan (seperti Rantai Kunci iCloud atau Pengurus Kata Laluan Google). Hearty Journal hanya menyimpan kunci awam yang tidak boleh digunakan untuk log masuk.<br><br>Memadam Passkey tidak mengeluarkan peranti yang sudah log masuk. Selepas menukar Hearty ID, pengurus kata laluan mungkin masih memaparkan nama lama; log masuk tidak terjejas.",
+		"Passkey (kunci laluan) membolehkan log masuk dengan Face ID, cap jari atau kunci skrin peranti, tanpa Hearty ID dan kata laluan.<br><br>Passkey disimpan di peranti atau pengurus kata laluan (seperti Rantai Kunci iCloud atau Pengurus Kata Laluan Google). Hearty Journal hanya menyimpan kunci awam yang tidak boleh digunakan untuk log masuk.<br><br>Memadam Passkey tidak mengeluarkan peranti yang sudah log masuk. Selepas menukar Hearty ID, pengurus kata laluan mungkin masih memaparkan nama lama; log masuk tidak terjejas.",
 		"Log masuk tanpa ID dan kata laluan",
 		"Namakan semula",
 		"Nama Passkey (maks. 20 aksara)",
 		"Nama mesti 1 ~ 20 aksara",
 		"Padam",
 		"Padam \"$name\"?<br>Anda tidak boleh lagi log masuk dengannya. Peranti yang sudah log masuk tidak dikeluarkan.<br>Padam juga Passkey ini daripada pengurus kata laluan.",
-		"Ini Passkey terakhir dan akaun belum ada kata laluan. Selepas dipadam, hanya akaun luar boleh digunakan untuk log masuk.",
 		"Peranti ini log masuk dengan Passkey ini dan akan kekal log masuk selepas dipadam.",
 		"Passkey dipadam",
 		"Disegerakkan ke peranti lain",
@@ -789,10 +788,9 @@ _h$["a"] = _h$["a"] || {
 		"Had Passkey (10) dicapai. Padam yang tidak digunakan dahulu",
 		"Peranti atau pengurus kata laluan ini sudah mempunyai Passkey",
 		"Passkey dicipta! Gunakannya untuk log masuk lain kali",
-		"Sahkan identiti anda dengan Passkey sedia ada",
 		"Seterusnya",
 		"Tamat masa. Cuba lagi",
-		"Terlalu banyak percubaan gagal. Cuba lagi dalam 15 minit"
+		"Terlalu banyak percubaan gagal. Cuba lagi dalam 5 minit"
 	],
 	// JS
 	ok: ["OK", "Sahkan", "Sudah tentu", "Betul"],
