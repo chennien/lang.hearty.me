@@ -662,6 +662,7 @@ _h$["p"] = _h$["p"] || {
 		"Felhasználási feltételek",
 		"Adatvédelmi irányelvek"
 	],
+	iap_ios_bonus: "A VIP-tagságod {date}-ig érvényes. Ha előfizetsz, az Apple már ma megkezdi a terhelést, a hátralévő napjaid pedig az előfizetési időszak után adódnak hozzá. Előfizetsz most?", 
 	iap_and: [
 		"Havonta automatikusan megújul, bármikor lemondható",
 		"[Hearty Journal VIP] Android-előfizetési tájékoztató",

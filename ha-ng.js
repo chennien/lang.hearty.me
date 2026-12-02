@@ -661,6 +661,7 @@ _h$["p"] = _h$["p"] || {
 		"Sharuɗɗan Sabis",
 		"Manufar Sirri"
 	],
+	iap_ios_bonus: "VIP ɗinka yana aiki har zuwa {date}. Idan ka yi rajista, Apple zai fara cire kuɗi daga yau, kuma za a ƙara sauran kwanakinka bayan lokacin rajistar. Ka yi rajista yanzu?", 
 	iap_and: [
 		"Sabuntawa kowane wata, soke a kowane lokaci",
 		"[Hearty Journal] Sharuɗɗan Biyan Kuɗi na Android",

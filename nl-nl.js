@@ -661,6 +661,7 @@ _h$["p"] = _h$["p"] || {
 		"Servicevoorwaarden",
 		"Privacybeleid"
 	],
+	iap_ios_bonus: "Je VIP is geldig tot {date}. Als je je abonneert, begint Apple vandaag met afschrijven en worden je resterende dagen na je abonnementsperiode toegevoegd. Nu abonneren?", 
 	iap_and: [
 		"Maandelijks verlengd, altijd opzegbaar",
 		"[Hearty Journal] Voorwaarden Android",

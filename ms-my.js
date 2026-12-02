@@ -661,6 +661,7 @@ _h$["p"] = _h$["p"] || {
 		"Terma Perkhidmatan",
 		"Dasar Privasi"
 	],
+	iap_ios_bonus: "VIP anda sah sehingga {date}. Jika anda melanggan, Apple akan mula mengenakan caj hari ini dan baki hari anda akan ditambah selepas tempoh langganan. Langgan sekarang?", 
 	iap_and: [
 		"Diperbaharui automatik setiap bulan, batal bila-bila masa",
 		"[Hearty Journal] Terma Langganan Android",

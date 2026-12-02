@@ -661,6 +661,7 @@ _h$["p"] = _h$["p"] || {
 		"Masharti ya Huduma",
 		"Sera ya Faragha"
 	],
+	iap_ios_bonus: "VIP yako ni halali hadi {date}. Ukijisajili, Apple itaanza kukutoza leo, na siku zako zilizosalia zitaongezwa baada ya kipindi cha usajili. Jisajili sasa?", 
 	iap_and: [
 		"Hujisasisha kila mwezi, sitisha wakati wowote",
 		"[Hearty Journal] Masharti ya Android",

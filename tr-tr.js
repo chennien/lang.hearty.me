@@ -661,6 +661,7 @@ _h$["p"] = _h$["p"] || {
 		"Hizmet Şartları",
 		"Gizlilik Politikası"
 	],
+	iap_ios_bonus: "VIP üyeliğin {date} tarihine kadar geçerli. Abone olursan Apple bugünden itibaren ücret almaya başlar ve kalan günlerin abonelik süresinin sonuna eklenir. Şimdi abone olmak ister misin?", 
 	iap_and: [
 		"Aylık yenilenir, istediğin zaman iptal et",
 		"[Hearty Journal] Android Koşulları",

@@ -661,6 +661,7 @@ _h$["p"] = _h$["p"] || {
 		"Termini di servizio",
 		"Informativa sulla privacy"
 	],
+	iap_ios_bonus: "Il tuo VIP è valido fino al {date}. Se ti abboni, Apple inizierà ad addebitare da oggi e i giorni rimanenti verranno aggiunti dopo il periodo di abbonamento. Abbonarti ora?", 
 	iap_and: [
 		"Rinnovo mensile, annulli quando vuoi",
 		"[Hearty Journal] Termini Android",

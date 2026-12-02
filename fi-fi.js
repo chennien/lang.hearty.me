@@ -662,6 +662,7 @@ _h$["p"] = _h$["p"] || {
 		"Käyttöehdot",
 		"Tietosuojakäytäntö"
 	],
+	iap_ios_bonus: "VIP-jäsenyytesi on voimassa {date} asti. Jos tilaat nyt, Apple alkaa veloittaa tänään, ja jäljellä olevat päiväsi lisätään tilausjakson perään. Tilataanko nyt?", 
 	iap_and: [
 		"Uusiutuu kuukausittain, peru milloin tahansa",
 		"[Hearty Journal VIP] Android-tilauksen ehdot",

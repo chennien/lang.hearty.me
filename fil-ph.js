@@ -663,6 +663,7 @@ _h$["p"] = _h$["p"] || {
 		"Terms of Service",
 		"Privacy Policy"
 	],
+	iap_ios_bonus: "Valid ang iyong VIP hanggang {date}. Kapag nag-subscribe ka, magsisimulang maningil ang Apple ngayong araw at idaragdag ang natitira mong mga araw pagkatapos ng iyong subscription period. Mag-subscribe na?", 
 	iap_and: [
 		"Auto-renew buwan-buwan, kanselahin anumang oras",
 		"[Hearty Journal VIP] Android Subscription",

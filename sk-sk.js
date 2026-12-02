@@ -662,6 +662,7 @@ _h$["p"] = _h$["p"] || {
 		"Podmienky služby",
 		"Ochrana súkromia"
 	],
+	iap_ios_bonus: "Tvoje VIP platí do {date}. Ak si predplatíš, Apple začne účtovať už dnes a zostávajúce dni sa pripočítajú po skončení obdobia predplatného. Predplatiť teraz?", 
 	iap_and: [
 		"Mesačné automatické obnovenie, kedykoľvek zrušiteľné",
 		"[Hearty Journal VIP] Podmienky predplatného Android",

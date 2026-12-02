@@ -662,6 +662,7 @@ _h$["p"] = _h$["p"] || {
 		"Vilkår for bruk",
 		"Personvern"
 	],
+	iap_ios_bonus: "VIP-en din er gyldig til {date}. Hvis du abonnerer, begynner Apple å belaste deg i dag, og de gjenværende dagene legges til etter abonnementsperioden. Vil du abonnere nå?", 
 	iap_and: [
 		"Fornyes automatisk hver måned, kan sies opp når som helst",
 		"[Hearty Journal VIP] Abonnementsvilkår for Android",
