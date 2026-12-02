@@ -748,8 +748,8 @@ _h$["I"] = _h$["I"] || {
 // account
 _h$["a"] = _h$["a"] || {
 	applock: [
-		"Bloqueio da app", 
-		"Desbloquear com %t ao abrir a app", 
+		"Bloqueio", 
+		"Desbloquear com %t", 
 		"O bloqueio da app está ativado", 
 		"O bloqueio da app está desativado", 
 		"Configure primeiro um bloqueio de ecrã nas definições do dispositivo", 
@@ -765,10 +765,10 @@ _h$["a"] = _h$["a"] || {
 	passkey: [
 		"Passkeys",
 		"Adicionar Passkey",
-		"Ainda não tens Passkeys",
-		"O que é uma Passkey?",
+		"Sem Passkeys",
+		"Ajuda",
 		"Inicia sessão com Face ID, impressão digital ou bloqueio de ecrã, sem Hearty ID nem palavra-passe, protegido contra phishing.<br><br>As Passkeys ficam no dispositivo ou num gestor de palavras-passe (ex.: Porta-chaves iCloud, Gestor de palavras-passe da Google). O Hearty Journal guarda só uma chave pública, inútil para iniciar sessão.<br><br>Remover não termina sessões ativas. Após mudar o ID, o nome antigo pode aparecer, sem afetar o início de sessão.",
-		"Inicia sessão sem Hearty ID nem palavra-passe",
+		"Inicia sessão sem ID nem palavra-passe",
 		"Mudar o nome",
 		"Nome da Passkey (máx. 20 caracteres)",
 		"Nome: 1 a 20 caracteres",
@@ -896,7 +896,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Idioma",
 	timezone: "Fuso horário",
 	newsletter: ["Newsletter", "Subscrever (notícias e histórias)"],
-	reminder: ["Lembrete diário", "Lembrar-me de escrever"],
+	reminder: ["Lembrete", "Lembrar-me"],
 	reminder_set: "Receberá um lembrete para escrever todos os dias às %t",
 	newsletter_shop: ["Newsletter da loja", "Subscrever (produtos e promoções)"],
 	rate: ["Amor e abraços", "Dar 5 estrelas"],

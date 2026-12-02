@@ -749,7 +749,7 @@ _h$["I"] = _h$["I"] || {
 _h$["a"] = _h$["a"] || {
 	applock: [
 		"Kunci Apl", 
-		"Buka kunci dengan %t apabila membuka apl", 
+		"Buka dengan %t", 
 		"Kunci Apl dihidupkan", 
 		"Kunci Apl dimatikan", 
 		"Sediakan kunci skrin dalam tetapan peranti terlebih dahulu", 
@@ -763,12 +763,12 @@ _h$["a"] = _h$["a"] || {
 		"Diari pada peranti ini akan kembali menggunakan kunci kod laluan"
 	], 
 	passkey: [
-		"Passkey (kunci laluan)",
+		"Passkey",
 		"Tambah Passkey",
 		"Belum ada Passkey",
-		"Apakah Passkey?",
+		"Bantuan",
 		"Passkey (kunci laluan) membolehkan log masuk dengan Face ID, cap jari atau kunci skrin peranti, tanpa Hearty ID dan kata laluan, serta selamat daripada pancingan data.<br><br>Passkey disimpan di peranti atau pengurus kata laluan (seperti Rantai Kunci iCloud atau Pengurus Kata Laluan Google). Hearty Journal hanya menyimpan kunci awam yang tidak boleh digunakan untuk log masuk.<br><br>Memadam Passkey tidak mengeluarkan peranti yang sudah log masuk. Selepas menukar Hearty ID, pengurus kata laluan mungkin masih memaparkan nama lama; log masuk tidak terjejas.",
-		"Selepas dicipta, log masuk tanpa Hearty ID dan kata laluan",
+		"Log masuk tanpa ID dan kata laluan",
 		"Namakan semula",
 		"Nama Passkey (maks. 20 aksara)",
 		"Nama mesti 1 ~ 20 aksara",
@@ -896,7 +896,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Bahasa",
 	timezone: "Zon Waktu",
 	newsletter: ["Surat berita", "Langgan (berita & cerita sekali-sekala)"],
-	reminder: ["Peringatan harian", "Ingatkan saya menulis"],
+	reminder: ["Peringatan", "Ingatkan saya"],
 	reminder_set: "Kami akan mengingatkan anda menulis setiap hari pada %t",
 	newsletter_shop: ["Surat berita kedai", "Langgan (produk baharu & promosi)"],
 	rate: ["Cinta & Pelukan", "Beri kami 5 bintang"],

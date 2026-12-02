@@ -748,8 +748,8 @@ _h$["I"] = _h$["I"] || {
 // account
 _h$["a"] = _h$["a"] || {
 	applock: [
-		"App-vergrendeling", 
-		"Ontgrendel met %t bij het openen van de app", 
+		"Vergrendeling", 
+		"Ontgrendel met %t", 
 		"App-vergrendeling staat aan", 
 		"App-vergrendeling staat uit", 
 		"Stel eerst een schermvergrendeling in via de instellingen van je apparaat", 
@@ -766,9 +766,9 @@ _h$["a"] = _h$["a"] || {
 		"Passkeys",
 		"Passkey toevoegen",
 		"Nog geen Passkeys",
-		"Wat is een Passkey?",
+		"Hulp",
 		"Log in met Face ID, vingerafdruk of schermvergrendeling, zonder Hearty ID en wachtwoord, veilig tegen phishing.<br><br>Passkeys staan op je apparaat of in een wachtwoordmanager (bijv. iCloud-sleutelhanger, Google Wachtwoordmanager). Hearty Journal bewaart alleen een openbare sleutel, onbruikbaar om in te loggen.<br><br>Verwijderen logt apparaten niet uit. Na een ID-wijziging kan de oude naam nog verschijnen; inloggen werkt gewoon.",
-		"Inloggen zonder Hearty ID en wachtwoord",
+		"Inloggen zonder ID en wachtwoord",
 		"Naam wijzigen",
 		"Passkey-naam (max. 20 tekens)",
 		"Naam: 1 ~ 20 tekens",
@@ -896,7 +896,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Taal",
 	timezone: "Tijdzone",
 	newsletter: ["Nieuwsbrief", "Aanmelden (nieuws & verhalen)"],
-	reminder: ["Dagelijkse herinnering", "Herinner me aan schrijven"],
+	reminder: ["Herinnering", "Herinner me"],
 	reminder_set: "We herinneren je elke dag om %t aan schrijven",
 	newsletter_shop: ["Shopnieuwsbrief", "Aanmelden (producten & acties)"],
 	rate: ["Liefde & knuffels", "Geef 5 sterren"],

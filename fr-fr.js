@@ -748,8 +748,8 @@ _h$["I"] = _h$["I"] || {
 // account
 _h$["a"] = _h$["a"] || {
 	applock: [
-		"Verrouillage de l’app", 
-		"Déverrouiller avec %t à l’ouverture de l’app", 
+		"Verrouillage", 
+		"Déverrouiller avec %t", 
 		"Le verrouillage de l’app est activé", 
 		"Le verrouillage de l’app est désactivé", 
 		"Configurez d’abord un verrouillage de l’écran dans les réglages de l’appareil", 
@@ -766,7 +766,7 @@ _h$["a"] = _h$["a"] || {
 		"Passkeys",
 		"Ajouter une Passkey",
 		"Aucune Passkey",
-		"Qu'est-ce qu'une Passkey ?",
+		"Aide",
 		"Connecte-toi avec Face ID, empreinte ou verrouillage d'écran, sans identifiant ni mot de passe, à l'abri de l'hameçonnage.<br><br>Les Passkeys sont stockées sur ton appareil ou dans un gestionnaire de mots de passe (trousseau iCloud, Gestionnaire de mots de passe de Google…). Hearty Journal ne garde qu'une clé publique, inutilisable pour se connecter.<br><br>Retirer une Passkey ne déconnecte pas les appareils. Après un changement d'identifiant, l'ancien nom peut rester affiché, sans effet sur la connexion.",
 		"Connexion sans identifiant ni mot de passe",
 		"Renommer",
@@ -896,7 +896,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Langue",
 	timezone: "Fuseau horaire",
 	newsletter: ["Newsletter", "S'abonner (actus et histoires)"],
-	reminder: ["Rappel quotidien", "Me rappeler d'écrire"],
+	reminder: ["Rappel quotidien", "Me rappeler"],
 	reminder_set: "Nous vous rappellerons d'écrire chaque jour à %t",
 	newsletter_shop: ["Lettres de la boutique", "S'abonner (nouveautés et promos)"],
 	rate: ["Un peu d'amour", "Donner 5 étoiles"],

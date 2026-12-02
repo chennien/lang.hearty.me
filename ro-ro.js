@@ -748,8 +748,8 @@ _h$["I"] = _h$["I"] || {
 // account
 _h$["a"] = _h$["a"] || {
 	applock: [
-		"Blocarea aplicației", 
-		"Deblochează cu %t la deschiderea aplicației", 
+		"Blocare", 
+		"Deblochează cu %t", 
 		"Blocarea aplicației este activată", 
 		"Blocarea aplicației este dezactivată", 
 		"Configurează mai întâi o blocare a ecranului din setările dispozitivului", 
@@ -763,12 +763,12 @@ _h$["a"] = _h$["a"] || {
 		"Jurnalul de pe acest dispozitiv va folosi din nou blocarea cu cod"
 	], 
 	passkey: [
-		"Passkey-uri",
+		"Passkey",
 		"Adaugă Passkey",
 		"Niciun Passkey",
-		"Ce este un Passkey?",
+		"Ajutor",
 		"Conectează-te cu Face ID, amprenta sau blocarea ecranului, fără Hearty ID și parolă, protejat de phishing.<br><br>Passkey-urile stau pe dispozitiv sau în managerul de parole (ex. Portchei iCloud, Managerul de parole Google). Hearty Journal păstrează doar o cheie publică, inutilă pentru conectare.<br><br>Eliminarea nu deconectează dispozitivele. După schimbarea ID-ului poate apărea numele vechi, fără efect asupra conectării.",
-		"Conectare fără Hearty ID și parolă",
+		"Conectare fără ID și parolă",
 		"Redenumește",
 		"Nume (max. 20 caractere)",
 		"Nume: 1–20 caractere",
@@ -896,7 +896,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Limbă",
 	timezone: "Fus orar",
 	newsletter: ["Newsletter", "Abonare (noutăți și povești)"],
-	reminder: ["Memento zilnic", "Amintește-mi să scriu"],
+	reminder: ["Memento", "Amintește-mi"],
 	reminder_set: "Îți vom aminti să scrii în fiecare zi la %t",
 	newsletter_shop: ["Mesaje de la magazin", "Abonare (produse și promoții)"],
 	rate: ["Dragoste și îmbrățișări", "Dă 5 stele"],

@@ -748,8 +748,8 @@ _h$["I"] = _h$["I"] || {
 // account
 _h$["a"] = _h$["a"] || {
 	applock: [
-		"Blokada aplikacji", 
-		"Odblokowuj za pomocą %t przy otwieraniu aplikacji", 
+		"Blokada", 
+		"Odblokuj za pomocą %t", 
 		"Blokada aplikacji jest włączona", 
 		"Blokada aplikacji jest wyłączona", 
 		"Najpierw ustaw blokadę ekranu w ustawieniach urządzenia", 
@@ -763,12 +763,12 @@ _h$["a"] = _h$["a"] || {
 		"Dziennik na tym urządzeniu znów będzie używać blokady kodem"
 	], 
 	passkey: [
-		"Klucze Passkey",
-		"Dodaj klucz Passkey",
-		"Brak kluczy Passkey",
-		"Czym jest Passkey?",
+		"Passkey",
+		"Dodaj Passkey",
+		"Brak Passkey",
+		"Pomoc",
 		"Loguj się przez Face ID, odcisk palca lub blokadę ekranu – bez Hearty ID i hasła, bezpiecznie wobec phishingu.<br><br>Klucze są na urządzeniu lub w menedżerze haseł (np. pęk kluczy iCloud, Menedżer haseł Google). Hearty Journal ma tylko klucz publiczny, bezużyteczny do logowania.<br><br>Usunięcie nie wylogowuje urządzeń. Po zmianie ID może widnieć stara nazwa – logowanie działa.",
-		"Logowanie bez Hearty ID i hasła",
+		"Logowanie bez ID i hasła",
 		"Zmień nazwę",
 		"Nazwa (maks. 20 znaków)",
 		"Nazwa: 1–20 znaków",
@@ -896,7 +896,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Język",
 	timezone: "Strefa czasowa",
 	newsletter: ["Newsletter", "Zapisz się (nowości i historie)"],
-	reminder: ["Codzienne przypomnienie", "Przypominaj mi o pisaniu"],
+	reminder: ["Przypomnienie", "Przypominaj"],
 	reminder_set: "Będziemy przypominać Ci o pisaniu codziennie o %t",
 	newsletter_shop: ["Newsletter sklepu", "Zapisz się (produkty i promocje)"],
 	rate: ["Miłość i uściski", "Daj 5 gwiazdek"],

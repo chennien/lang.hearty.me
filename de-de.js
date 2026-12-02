@@ -749,7 +749,7 @@ _h$["I"] = _h$["I"] || {
 _h$["a"] = _h$["a"] || {
 	applock: [
 		"App-Sperre", 
-		"Beim Öffnen der App mit %t entsperren", 
+		"Mit %t entsperren", 
 		"App-Sperre ist aktiviert", 
 		"App-Sperre ist deaktiviert", 
 		"Richte zuerst eine Displaysperre in den Geräteeinstellungen ein", 
@@ -765,10 +765,10 @@ _h$["a"] = _h$["a"] || {
 	passkey: [
 		"Passkeys",
 		"Passkey hinzufügen",
-		"Noch keine Passkeys",
-		"Was ist ein Passkey?",
+		"Keine Passkeys",
+		"Hilfe",
 		"Melde dich per Face ID, Fingerabdruck oder Bildschirmsperre an – ohne Hearty ID und Passwort, sicher vor Phishing.<br><br>Passkeys liegen auf deinem Gerät oder im Passwortmanager (z. B. iCloud-Schlüsselbund, Google Passwortmanager). Hearty Journal speichert nur einen öffentlichen Schlüssel, der keine Anmeldung erlaubt.<br><br>Entfernen meldet angemeldete Geräte nicht ab. Nach einer ID-Änderung zeigt der Passwortmanager evtl. den alten Namen – die Anmeldung klappt trotzdem.",
-		"Dann ohne Hearty ID und Passwort anmelden",
+		"Anmelden ohne ID und Passwort",
 		"Umbenennen",
 		"Passkey-Name (max. 20 Zeichen)",
 		"Name: 1 ~ 20 Zeichen",
@@ -896,7 +896,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Sprache",
 	timezone: "Zeitzone",
 	newsletter: ["Newsletter", "Abonnieren (News & Geschichten)"],
-	reminder: ["Tägliche Erinnerung", "Ans Schreiben erinnern"],
+	reminder: ["Erinnerung", "Erinnern"],
 	reminder_set: "Wir erinnern dich täglich um %t ans Schreiben",
 	newsletter_shop: ["Shop-Newsletter", "Abonnieren (neue Produkte & Angebote)"],
 	rate: ["Liebe & Umarmung", "5 Sterne geben"],

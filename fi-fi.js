@@ -749,8 +749,8 @@ _h$["I"] = _h$["I"] || {
 // account
 _h$["a"] = _h$["a"] || {
 	applock: [
-		"Sovelluslukitus", 
-		"Avaa lukitus sovellusta avattaessa: %t", 
+		"Lukitus", 
+		"Avaa lukitus: %t", 
 		"Sovelluslukitus on käytössä", 
 		"Sovelluslukitus ei ole käytössä", 
 		"Ota ensin näytön lukitus käyttöön laitteen asetuksista", 
@@ -764,12 +764,12 @@ _h$["a"] = _h$["a"] || {
 		"Tämän laitteen päiväkirja käyttää taas näyttölukon PIN-koodia"
 	], 
 	passkey: [
-		"Passkey-tunnisteet",
+		"Passkey",
 		"Lisää Passkey",
-		"Ei vielä Passkeytä",
-		"Mikä on Passkey?",
+		"Ei Passkeytä",
+		"Ohje",
 		"Passkeyllä kirjaudut laitteen Face ID:llä, sormenjäljellä tai näytön lukituksella ilman tunnusta ja salasanaa, suojassa tietojenkalastelulta.<br><br>Passkey tallennetaan laitteeseesi tai salasanojen hallintaan (kuten iCloud-avainnippu tai Googlen salasanojen ylläpito). Hearty Journal tallentaa vain julkisen avaimen, jolla ei voi kirjautua.<br><br>Passkeyn poistaminen ei kirjaa ulos kirjautuneita laitteita. Hearty ID:n vaihdon jälkeen salasanojen hallinta voi näyttää vanhan nimen; se ei vaikuta kirjautumiseen.",
-		"Luomisen jälkeen kirjaudut ilman tunnusta ja salasanaa",
+		"Kirjaudu ilman tunnusta ja salasanaa",
 		"Nimeä uudelleen",
 		"Passkeyn nimi (enintään 20 merkkiä)",
 		"Nimessä on oltava 1–20 merkkiä",
@@ -897,7 +897,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Kieli",
 	timezone: "Aikavyöhyke",
 	newsletter: ["Sähköposti-ilmoitukset", "Kirjekaveri-ilmoitukset, uutiskirje"],
-	reminder: ["Päivittäinen muistutus", "Muistuta kirjoittamaan"],
+	reminder: ["Muistutus", "Muistuta"],
 	reminder_set: "Muistutamme sinua kirjoittamaan joka päivä klo %t",
 	newsletter_shop: ["Life Shopin uutiskirje", "Uutuudet ja tarjoukset"],
 	rate: ["Kannusta meitä", "Anna 5 tähteä"],

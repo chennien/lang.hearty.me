@@ -750,7 +750,7 @@ _h$["I"] = _h$["I"] || {
 _h$["a"] = _h$["a"] || {
 	applock: [
 		"Appzár", 
-		"Feloldás az app megnyitásakor: %t", 
+		"Feloldás: %t", 
 		"Az appzár be van kapcsolva", 
 		"Az appzár ki van kapcsolva", 
 		"Először állíts be képernyőzárat az eszköz beállításaiban", 
@@ -764,12 +764,12 @@ _h$["a"] = _h$["a"] || {
 		"Ezen az eszközön a napló ismét a PIN-kódos képernyőzárat használja"
 	], 
 	passkey: [
-		"Passkey (hozzáférési kulcs)",
+		"Passkey",
 		"Passkey hozzáadása",
-		"Még nincs passkey-ed",
-		"Mi az a passkey?",
+		"Nincs passkey",
+		"Súgó",
 		"A passkey (hozzáférési kulcs) a készülék Face ID-jával, ujjlenyomatával vagy képernyőzárával jelentkeztet be, fiók és jelszó nélkül, adathalászat ellen védetten.<br><br>A passkey a készülékeden vagy a jelszókezelődben (pl. iCloud-kulcskarika, Google Jelszókezelő) tárolódik, a Hearty Journal csak egy bejelentkezésre alkalmatlan nyilvános kulcsot őriz.<br><br>A passkey eltávolítása nem jelentkezteti ki a bejelentkezett készülékeket. A Hearty ID módosítása után a jelszókezelő a régi nevet mutathatja, ez nem befolyásolja a bejelentkezést.",
-		"Létrehozás után fiók és jelszó nélkül léphetsz be",
+		"Belépés fiók és jelszó nélkül",
 		"Átnevezés",
 		"Passkey neve (max. 20 karakter)",
 		"A név 1–20 karakter legyen",
@@ -897,7 +897,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Nyelv",
 	timezone: "Időzóna",
 	newsletter: ["E-mail-értesítések", "Közös napló értesítések, hírlevél"],
-	reminder: ["Napi emlékeztető", "Emlékeztess az írásra"],
+	reminder: ["Emlékeztető", "Emlékeztess"],
 	reminder_set: "Napi írási emlékeztető beállítva: %t",
 	newsletter_shop: ["Life Shop hírlevél", "Újdonságok, akciók"],
 	rate: ["Biztass minket", "5 csillag"],

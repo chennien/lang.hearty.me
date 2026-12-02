@@ -748,8 +748,8 @@ _h$["I"] = _h$["I"] || {
 // account
 _h$["a"] = _h$["a"] || {
 	applock: [
-		"Kufuli ya programu", 
-		"Fungua kwa %t unapofungua programu", 
+		"Kufuli", 
+		"Fungua kwa %t", 
 		"Kufuli ya programu imewashwa", 
 		"Kufuli ya programu imezimwa", 
 		"Kwanza weka kufuli ya skrini katika mipangilio ya kifaa", 
@@ -766,9 +766,9 @@ _h$["a"] = _h$["a"] || {
 		"Passkey",
 		"Ongeza Passkey",
 		"Bado hakuna Passkey",
-		"Passkey ni nini?",
+		"Msaada",
 		"Ingia kwa Face ID, alama ya kidole au kufuli ya skrini, bila Hearty ID wala nenosiri, salama dhidi ya ulaghai (phishing).<br><br>Passkey huhifadhiwa kwenye kifaa au kidhibiti cha manenosiri (k.m. iCloud Keychain, Google Password Manager). Hearty Journal huhifadhi ufunguo wa umma tu, usioweza kutumika kuingia.<br><br>Kuiondoa hakutoi vifaa vilivyoingia. Ukibadilisha ID, jina la zamani linaweza kuonekana bila kuathiri kuingia.",
-		"Ingia bila Hearty ID na nenosiri",
+		"Ingia bila ID na nenosiri",
 		"Badilisha jina",
 		"Jina la Passkey (hadi herufi 20)",
 		"Jina: herufi 1 ~ 20",
@@ -896,7 +896,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Lugha",
 	timezone: "Saa za Eneo",
 	newsletter: ["Jarida", "Jiunge (habari na hadithi)"],
-	reminder: ["Kikumbusho cha kila siku", "Nikumbushe kuandika"],
+	reminder: ["Kikumbusho", "Nikumbushe"],
 	reminder_set: "Tutakukumbusha kuandika kila siku saa %t",
 	newsletter_shop: ["Barua za Duka", "Jiunge (bidhaa mpya na ofa)"],
 	rate: ["Upendo na Kumbatio", "Tupe nyota 5"],

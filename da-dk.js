@@ -749,7 +749,7 @@ _h$["I"] = _h$["I"] || {
 _h$["a"] = _h$["a"] || {
 	applock: [
 		"Applås", 
-		"Lås op med %t, når appen åbnes", 
+		"Lås op med %t", 
 		"Applås er slået til", 
 		"Applås er slået fra", 
 		"Konfigurer først en skærmlås i enhedens indstillinger", 
@@ -765,10 +765,10 @@ _h$["a"] = _h$["a"] || {
 	passkey: [
 		"Adgangsnøgler",
 		"Tilføj adgangsnøgle",
-		"Ingen adgangsnøgler endnu",
-		"Hvad er en adgangsnøgle?",
+		"Ingen adgangsnøgler",
+		"Hjælp",
 		"Med en adgangsnøgle logger du ind med enhedens Face ID, fingeraftryk eller skærmlås – uden ID og adgangskode, og beskyttet mod phishing.<br><br>Adgangsnøgler gemmes på din enhed eller i en adgangskodeadministrator (fx iCloud-nøglering eller Google Adgangskodeadministrator). Hearty Journal gemmer kun en offentlig nøgle, som ikke kan bruges til at logge ind.<br><br>Fjerner du en adgangsnøgle, logges indloggede enheder ikke ud. Skifter du Hearty ID, kan adgangskodeadministratoren vise det gamle navn; det påvirker ikke login.",
-		"Derefter kan du logge ind uden ID og adgangskode",
+		"Log ind uden ID og adgangskode",
 		"Omdøb",
 		"Navn på adgangsnøgle (op til 20 tegn)",
 		"Navnet skal være 1-20 tegn",
@@ -896,7 +896,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Sprog",
 	timezone: "Tidszone",
 	newsletter: ["Nyhedsbrev", "Tilmeld (nyheder og historier af og til)"],
-	reminder: ["Daglig påmindelse", "Mind mig om at skrive"],
+	reminder: ["Påmindelse", "Mind mig"],
 	reminder_set: "Vi minder dig om at skrive hver dag kl. %t",
 	newsletter_shop: ["Butiksnyheder", "Tilmeld (nye produkter og tilbud)"],
 	rate: ["Kærlighed & kram", "Giv os 5 stjerner"],

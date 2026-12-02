@@ -750,7 +750,7 @@ _h$["I"] = _h$["I"] || {
 _h$["a"] = _h$["a"] || {
 	applock: [
 		"Zámok aplikácie", 
-		"Pri otvorení aplikácie odomknúť pomocou %t", 
+		"Odomknúť pomocou %t", 
 		"Zámok aplikácie je zapnutý", 
 		"Zámok aplikácie je vypnutý", 
 		"Najprv si v nastaveniach zariadenia nastavte zámku obrazovky", 
@@ -766,10 +766,10 @@ _h$["a"] = _h$["a"] || {
 	passkey: [
 		"Passkey",
 		"Pridať Passkey",
-		"Zatiaľ žiadny Passkey",
-		"Čo je Passkey?",
+		"Žiadny Passkey",
+		"Pomoc",
 		"Passkey (prístupový kľúč) prihlasuje cez Face ID, odtlačok prsta alebo zámku obrazovky – bez účtu a hesla a bez rizika phishingu.<br><br>Passkey je uložený v zariadení alebo v správcovi hesiel (napr. Kľúčenka na iCloude, Správca hesiel Google). Hearty Journal uchováva len verejný kľúč, ktorým sa prihlásiť nedá.<br><br>Odstránenie Passkey neodhlási prihlásené zariadenia. Po zmene Hearty ID môže správca hesiel zobrazovať staré meno, prihlásenie to neovplyvní.",
-		"Potom sa prihlásiš bez zadávania účtu a hesla",
+		"Prihlásenie bez účtu a hesla",
 		"Premenovať",
 		"Názov Passkey (max. 20 znakov)",
 		"Názov musí mať 1–20 znakov",
@@ -897,7 +897,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Jazyk",
 	timezone: "Časové pásmo",
 	newsletter: ["E-mailové upozornenia", "Upozornenia od pisateľov, newsletter"],
-	reminder: ["Denná pripomienka", "Pripomínať písanie"],
+	reminder: ["Pripomienka", "Pripomínať"],
 	reminder_set: "Každý deň o %t vám pripomenieme písanie",
 	newsletter_shop: ["Newsletter Life Shopu", "Novinky a zľavy"],
 	rate: ["Povzbuď nás", "Daj nám 5 hviezdičiek"],

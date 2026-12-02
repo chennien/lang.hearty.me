@@ -750,8 +750,8 @@ _h$["I"] = _h$["I"] || {
 // account
 _h$["a"] = _h$["a"] || {
 	applock: [
-		"Bloqueo de la app", 
-		"Desbloquear con %t al abrir la app", 
+		"Bloqueo", 
+		"Desbloquear con %t", 
 		"El bloqueo de la app está activado", 
 		"El bloqueo de la app está desactivado", 
 		"Primero configura un bloqueo de pantalla en los ajustes del dispositivo", 
@@ -768,9 +768,9 @@ _h$["a"] = _h$["a"] || {
 		"Passkeys",
 		"Añadir Passkey",
 		"Sin Passkeys",
-		"¿Qué es una Passkey?",
+		"Ayuda",
 		"Inicia sesión con Face ID, huella o bloqueo de pantalla, sin Hearty ID ni contraseña y a salvo del phishing.<br><br>Las Passkeys se guardan en tu dispositivo o gestor de contraseñas (p. ej. Llavero de iCloud, Gestor de contraseñas de Google). Hearty Journal solo guarda una clave pública, inútil para entrar.<br><br>Eliminarla no cierra sesiones abiertas. Si cambias tu Hearty ID, el gestor puede mostrar el nombre anterior; no afecta al acceso.",
-		"Entra sin Hearty ID ni contraseña",
+		"Entra sin ID ni contraseña",
 		"Cambiar nombre",
 		"Nombre (máx. 20 caracteres)",
 		"Nombre: de 1 a 20 caracteres",
@@ -898,7 +898,7 @@ _h$["a"] = _h$["a"] || {
 	language: "Idioma",
 	timezone: "Zona horaria",
 	newsletter: ["Avisos por correo", "Diarios compartidos y boletín"],
-	reminder: ["Recordatorio diario", "Recordarme escribir"],
+	reminder: ["Recordatorio", "Recordarme"],
 	reminder_set: "Te recordaremos escribir cada día a las %t",
 	newsletter_shop: ["Boletín de Hearty Life Shop", "Novedades y ofertas"],
 	rate: ["Apóyanos", "Danos 5 estrellas"],
