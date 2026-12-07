@@ -336,7 +336,9 @@ _h$["e"] = _h$["e"] || {
 		'Padam "$title"?',
 		"Padam",
 		"Tetapkan (atau kosongkan untuk memadam)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (atau kosongkan untuk memadam)"
+		"https://youtu.be/vYFnZdUiUyg (atau kosongkan untuk memadam)", 
+		"Tambah video ke diari?", 
+		"Ya"
 	],
 	yt: [
 		"Senarai Main",

@@ -335,7 +335,9 @@ _h$["e"] = _h$["e"] || {
 		"Slette «$title»?",
 		"Slett",
 		"Angi (tomt = fjern)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (tomt = fjern video)"
+		"https://youtu.be/vYFnZdUiUyg (tomt = fjern video)", 
+		"Vil du legge til videoen i dagboken?", 
+		"Ja"
 	],
 	yt: [
 		"Spilledåse",

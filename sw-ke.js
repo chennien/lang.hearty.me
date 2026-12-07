@@ -336,7 +336,9 @@ _h$["e"] = _h$["e"] || {
 		'Thibitisha kuondoa "$title"?',
 		"Ondoa",
 		"Weka (wazi = futa)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (wazi = futa)"
+		"https://youtu.be/vYFnZdUiUyg (wazi = futa)", 
+		"Ongeza video hii kwenye shajara?", 
+		"Ndiyo"
 	],
 	yt: [
 		"Orodha ya Kucheza",

@@ -335,7 +335,9 @@ _h$["e"] = _h$["e"] || {
 		"Ta bort ”$title”?",
 		"Ta bort",
 		"Ange (lämna tomt för att ta bort)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (lämna tomt för att ta bort videon)"
+		"https://youtu.be/vYFnZdUiUyg (lämna tomt för att ta bort videon)", 
+		"Vill du lägga till videon i dagboken?", 
+		"Ja"
 	],
 	yt: [
 		"Musiklåda",

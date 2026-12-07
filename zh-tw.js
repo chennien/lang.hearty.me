@@ -335,7 +335,9 @@ _h$["e"] = _h$["e"] || {
 		"確認刪除「$title」嗎？", 
 		"刪除", 
 		"設置 (留空以移除)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (留空則移除影片)"
+		"https://youtu.be/vYFnZdUiUyg (留空則移除影片)", 
+		"為日記加入影片嗎？", 
+		"是"
 	], 
 	yt: [
 		"音樂盒子", 

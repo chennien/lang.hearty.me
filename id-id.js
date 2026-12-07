@@ -336,7 +336,9 @@ _h$["e"] = _h$["e"] || {
 		'Yakin ingin menghapus "$title"?',
 		"Hapus",
 		"Atur (kosong = hapus)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (kosong = hapus)"
+		"https://youtu.be/vYFnZdUiUyg (kosong = hapus)", 
+		"Tambahkan video ke buku harian?", 
+		"Ya"
 	],
 	yt: [
 		"Playlist",

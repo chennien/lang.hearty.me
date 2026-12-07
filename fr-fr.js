@@ -336,7 +336,9 @@ _h$["e"] = _h$["e"] || {
 		"Supprimer « $title » ?",
 		"Supprimer",
 		"Valider (vide = effacer)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (vide = effacer)"
+		"https://youtu.be/vYFnZdUiUyg (vide = effacer)", 
+		"Ajouter la vidéo au journal ?", 
+		"Oui"
 	],
 	yt: [
 		"Playlist",

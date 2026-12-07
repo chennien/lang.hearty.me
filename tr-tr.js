@@ -336,7 +336,9 @@ _h$["e"] = _h$["e"] || {
 		"“$title” kaldırılsın mı?",
 		"Kaldır",
 		"Ayarla (boş = temizle)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (boş = temizle)"
+		"https://youtu.be/vYFnZdUiUyg (boş = temizle)", 
+		"Video günlüğe eklensin mi?", 
+		"Evet"
 	],
 	yt: [
 		"Çalma Listesi",

@@ -336,7 +336,9 @@ _h$["e"] = _h$["e"] || {
 		'Xác nhận xóa "$title"?',
 		"Xóa",
 		"Đặt (trống = xóa)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (trống = xóa)"
+		"https://youtu.be/vYFnZdUiUyg (trống = xóa)", 
+		"Thêm video vào nhật ký?", 
+		"Có"
 	],
 	yt: [
 		"Danh sách phát",

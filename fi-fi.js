@@ -335,7 +335,9 @@ _h$["e"] = _h$["e"] || {
 		"Poistetaanko ”$title”?",
 		"Poista",
 		"Aseta (jätä tyhjäksi poistaaksesi)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (tyhjä poistaa videon)"
+		"https://youtu.be/vYFnZdUiUyg (tyhjä poistaa videon)", 
+		"Lisätäänkö video päiväkirjaan?", 
+		"Kyllä"
 	],
 	yt: [
 		"Musiikkilaatikko",

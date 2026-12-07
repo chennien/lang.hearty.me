@@ -336,7 +336,9 @@ _h$["e"] = _h$["e"] || {
 		'Tabbatar da cire "$title"?',
 		"Cire",
 		"Saita (ko bar shi babu komai don sharewa)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (ko bar shi babu komai don sharewa)"
+		"https://youtu.be/vYFnZdUiUyg (ko bar shi babu komai don sharewa)", 
+		"Ƙara bidiyon a cikin littafin tarihinka?", 
+		"Ee"
 	],
 	yt: [
 		"Jerin Waƙoƙi",

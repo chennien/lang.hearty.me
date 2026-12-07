@@ -336,7 +336,9 @@ _h$["e"] = _h$["e"] || {
 		"Elimini „$title”?",
 		"Elimină",
 		"Setează (gol = șterge)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (gol = șterge)"
+		"https://youtu.be/vYFnZdUiUyg (gol = șterge)", 
+		"Adaugi videoclipul în jurnal?", 
+		"Da"
 	],
 	yt: [
 		"Playlist",

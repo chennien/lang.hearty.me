@@ -335,7 +335,9 @@ _h$["e"] = _h$["e"] || {
 		"Biztosan törlöd: „$title”?",
 		"Törlés",
 		"Beállítás (üresen hagyva törlődik)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (üresen hagyva a videó törlődik)"
+		"https://youtu.be/vYFnZdUiUyg (üresen hagyva a videó törlődik)", 
+		"Hozzáadod a videót a naplóhoz?", 
+		"Igen"
 	],
 	yt: [
 		"Zenedoboz",

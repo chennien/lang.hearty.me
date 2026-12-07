@@ -336,7 +336,9 @@ _h$["e"] = _h$["e"] || {
 		'Confirmas que queres remover «$title»?',
 		"Remover",
 		"Definir (vazio = limpar)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (vazio = limpar)"
+		"https://youtu.be/vYFnZdUiUyg (vazio = limpar)", 
+		"Adicionar o vídeo ao diário?", 
+		"Sim"
 	],
 	yt: [
 		"Playlist",

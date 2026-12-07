@@ -336,7 +336,9 @@ _h$["e"] = _h$["e"] || {
 		'Tanggalin ang "$title"?',
 		"Tanggalin",
 		"Itakda (iwanang blangko para tanggalin)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (iwanang blangko para tanggalin)"
+		"https://youtu.be/vYFnZdUiUyg (iwanang blangko para tanggalin)", 
+		"Idagdag ang video sa diary mo?", 
+		"Oo"
 	],
 	yt: [
 		"Music Box",

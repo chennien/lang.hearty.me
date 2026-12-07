@@ -335,7 +335,9 @@ _h$["e"] = _h$["e"] || {
 		"Naozaj zmazať „$title“?",
 		"Zmazať",
 		"Nastaviť (prázdne = odstrániť)", // 預留未使用
-		"https://youtu.be/vYFnZdUiUyg (prázdne = odstrániť video)"
+		"https://youtu.be/vYFnZdUiUyg (prázdne = odstrániť video)", 
+		"Pridať video do denníka?", 
+		"Áno"
 	],
 	yt: [
 		"Hudobná skrinka",
